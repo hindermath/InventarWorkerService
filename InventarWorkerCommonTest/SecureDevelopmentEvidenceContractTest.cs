@@ -63,7 +63,7 @@ public sealed partial class SecureDevelopmentEvidenceContractTest
     [TestMethod]
     public void IntakeClassification_UsesFiveAllowedStates_WithCompleteDisposition()
     {
-        var intake = File.ReadAllText(PathInRepository("Lastenheft_Secure-Development-Hardening.002-secure-development-hardening.md"));
+        var intake = File.ReadAllText(PathInRepository("specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md"));
         foreach (var state in AllowedIntakeStates)
         {
             StringAssert.Contains(intake, $"`{state}`", $"Missing intake classification state {state}.");

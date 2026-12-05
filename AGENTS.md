@@ -9,6 +9,7 @@ EN: Read the project constitution and the relevant [detailed rules](docs/agent-g
 before working. They supplement the binding work, security, verification and approval rules.
 
 ## Build, Test, and Development Commands
+- Toolchain / Werkzeugkette: .NET 11 (`net11.0`) / C# 15.0.
 - `dotnet restore InventarWorkerService.sln`: restore dependencies for all projects.
 - `dotnet build InventarWorkerService.sln`: compile the full solution.
 - `dotnet run --project InventarWorkerService/InventarWorkerService.csproj`: run local API/worker service.
