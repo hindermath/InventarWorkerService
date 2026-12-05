@@ -9,7 +9,7 @@
 
 > Dieses Lastenheft ist Teil einer dreiteiligen Lastenheft-Serie für die
 > Terminal.Gui-Migration in InventarWorkerService. Überblick:
-> [`Lastenheft_TerminalGui_Migration.md`](Lastenheft_TerminalGui_Migration.md)
+> [`Lastenheft_TerminalGui_Migration.md`](specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md)
 
 ---
 

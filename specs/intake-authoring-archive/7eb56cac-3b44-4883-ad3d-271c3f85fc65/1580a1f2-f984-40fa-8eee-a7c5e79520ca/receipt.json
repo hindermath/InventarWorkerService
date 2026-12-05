@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.1",
+  "receiptId": "7eb56cac-3b44-4883-ad3d-271c3f85fc65",
+  "generator": {
+    "preset": "intake-authoring-governance",
+    "version": "0.1.1"
+  },
+  "createdAt": "2026-12-05T13:51:38Z",
+  "status": "ReadyForReview",
+  "target": {
+    "path": "Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+    "normalizedSha256": "9e4dbe9b7564ced3f427052b816c681363c8ac54687eb80a5173907ad4d8ae3f"
+  },
+  "sources": [
+    {
+      "order": 1,
+      "kind": "Pasted",
+      "label": "Legacy target before Intake Creator adoption",
+      "location": "SnapshotOnly",
+      "path": "N/A",
+      "normalizedSha256": "0eb3177a72df3e17c09828a1eca197656785500945aa62405a46acd351edd5f5",
+      "gitBlob": "67d687695af8686857070784a2d171da0f5d1a03"
+    }
+  ],
+  "profile": "level2-lastenheft",
+  "languagePolicy": "GermanFirstEnglishSecond",
+  "decisions": [
+    {
+      "id": "IAD001",
+      "status": "Answered",
+      "question": "Welcher Zielpfad bleibt verbindlich?",
+      "answer": "Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+      "evidence": "Die aktive Repository-Abarbeitungsreihenfolge benennt diesen Pfad."
+    },
+    {
+      "id": "IAD002",
+      "status": "Answered",
+      "question": "Darf der bestehende Alt-Intake aktualisiert werden?",
+      "answer": "Ja, als diff-arme LegacyAdoption.",
+      "evidence": "Der aktuelle Nutzerauftrag autorisiert Creator-Normalisierung und Review der aktiven Level-2-Intakes."
+    },
+    {
+      "id": "IAD003",
+      "status": "Answered",
+      "question": "Welcher fachliche Umfang bleibt erhalten?",
+      "answer": "Der bestehende fachliche Scope bleibt unveraendert; ergaenzt werden nur Creator-Vertrag und nachgewiesene Konsistenzkorrekturen.",
+      "evidence": "Genehmigter scope-neutraler Flottenplan."
+    },
+    {
+      "id": "IAD004",
+      "status": "Answered",
+      "question": "Welche Delivery Authority gilt fuer spaetere autonome Laeufe?",
+      "answer": "LocalImplementation.",
+      "evidence": "Dieser Authoring-Lauf erteilt keine Remote-Autoritaet."
+    }
+  ],
+  "openDecisionIds": [],
+  "questionCount": 0,
+  "agentSurface": {
+    "specifyCanonicalId": "speckit.specify",
+    "specifyInvocation": "$speckit-specify",
+    "autonomousCanonicalId": "speckit.autonomous",
+    "autonomousInvocation": "$speckit-autonomous"
+  },
+  "deliveryAuthority": "LocalImplementation",
+  "authorityEvidence": "Explicit instruction from Thorsten on 2026-12-05 to update existing intakes locally and reuse matching build evidence. No review, release, remote delivery, or baseline approval.",
+  "promptState": "Enabled",
+  "nextAction": "$speckit-intake-review Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
+  "provenanceMode": "Supersession",
+  "supersedes": {
+    "receiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung-ad5a7e1f-3ea3-4926-84f4-eceddcd428d9.json",
+    "receiptNormalizedSha256": "4680b60cce53883249a01f45b75b4932b52159adb441fb3b5cd0a6e609a4d53c",
+    "targetNormalizedSha256": "3166f34e5d7003cfe28738785c322e3c3fd1431b7e2dec80c738cf0ec342268d",
+    "archiveTargetPath": "specs/intake-authoring-archive/be2f2566-e882-4398-8f8e-6d1c68d36f93/ad5a7e1f-3ea3-4926-84f4-eceddcd428d9/target.md",
+    "archiveReceiptPath": "specs/intake-authoring-archive/be2f2566-e882-4398-8f8e-6d1c68d36f93/ad5a7e1f-3ea3-4926-84f4-eceddcd428d9/receipt.json"
+  },
+  "legacyAdoption": {
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
+  },
+  "updateAuthorized": true,
+  "updateAuthorityEvidence": "Explicit instruction from Thorsten on 2026-12-05 to update existing intakes locally and reuse matching build evidence. No review, release, remote delivery, or baseline approval."
+}

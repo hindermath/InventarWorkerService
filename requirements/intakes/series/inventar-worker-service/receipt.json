@@ -1,37 +1,37 @@
 {
   "schemaVersion": "1.0",
   "documentType": "IntakeSeriesReceipt",
-  "receiptId": "d3d95040-e4b1-42ba-8031-e58b1e6cd421",
+  "receiptId": "635415fa-2573-45f2-beef-39053c4b4ea2",
   "seriesId": "6e617b77-9ce9-4e4c-91cc-8cd077e0ba7c",
   "generator": {
     "preset": "intake-sequencing-governance",
     "version": "0.2.6"
   },
-  "createdAt": "2026-09-13T17:49:18Z",
+  "createdAt": "2026-12-05T21:48:36Z",
   "operation": {
-    "operationId": "32c40cc2-8900-4166-bf10-88763136496a",
+    "operationId": "e9e6ba99-8f05-4894-ba00-28814da243bd",
     "type": "Update",
-    "authorityEvidence": "Expliziter Nutzerauftrag vom 2026-09-13: die veraltete T108-T122-Aussage korrigieren und die text-first Mermaid-Ergaenzung dauerhaft aufnehmen."
+    "authorityEvidence": "Authorized local Intake corrections; navigation-only repair after moving the completed overview. No change to execution authority, readiness, or completion gates."
   },
   "status": "Ready",
   "manifest": {
     "path": "requirements/intakes/series/inventar-worker-service/manifest.json",
-    "normalizedSha256": "e7d6a5d82a1375c9a866a613447084cd320dcb58cce754124280c5b2c01dff98"
+    "normalizedSha256": "9eec6aba1ac3b98be66679839935e82ed30ffa821282025d943d725422c73f22"
   },
   "supersedes": {
-    "receiptPath": "specs/intake-authoring-archive/series/inventar-worker-service/2026-09-13-mermaid-evidence-update/series-receipt.before.json",
-    "receiptNormalizedSha256": "9b76b5eb4fc39f886a38f5cc31f3b7f0f70d74cd0389cef34ce506555b03cee5",
-    "manifestArchivePath": "specs/intake-authoring-archive/series/inventar-worker-service/2026-09-13-mermaid-evidence-update/manifest.before.json",
-    "manifestArchiveSha256": "e7d6a5d82a1375c9a866a613447084cd320dcb58cce754124280c5b2c01dff98"
+    "receiptPath": "requirements/intakes/series/inventar-worker-service/history/efb94bce-338c-4b34-a033-d3cbd95a1619/receipt.json",
+    "receiptNormalizedSha256": "8dc3ab4cf31042ec181c727a5a41669b201c35ae9e673f0df7b3d6aef97bbf8b",
+    "manifestArchivePath": "requirements/intakes/series/inventar-worker-service/history/efb94bce-338c-4b34-a033-d3cbd95a1619/manifest.json",
+    "manifestArchiveSha256": "6122b30afc524632242cca3141a3ce005d3e729e075f7ca536c57435b6ddbd53"
   },
   "tombstone": {
     "path": "N/A",
     "normalizedSha256": "N/A"
   },
   "evidenceChange": {
-    "path": "Lastenheft_Abarbeitungsreihenfolge.md",
-    "normalizedSha256": "9bf22953711a4f51883a55c1d2a7f638d7785c345d518b28d8129acb2ec62215",
-    "summary": "Korrigiert den Feature-002-Abschluss auf MergeAndSync mit 122/122 und ergaenzt eine vollstaendige text-first Seriensicht mit zusaetzlichem Mermaid-Diagramm.",
+    "path": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md",
+    "normalizedSha256": "84280f34bede021aa8ea6e2513ee157c81375414d4f454440e78a96fa7142766",
+    "summary": "Navigation-only link repair in the completed Terminal.Gui overview and three blocked sub-intakes. Prior bytes preserved; graph and lifecycle states unchanged.",
     "targetCountBefore": 17,
     "targetCountAfter": 17,
     "rootCountBefore": 5,
@@ -40,5 +40,38 @@
     "dependencyCountAfter": 12,
     "lifecycleChanges": []
   },
-  "nextAction": "$speckit-intake-series-status"
+  "nextAction": "$speckit-intake-series-status",
+  "archivedRelocations": [
+    {
+      "from": "Lastenheft_Secure-Development-Hardening.002-secure-development-hardening.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
+      "normalizedSha256": "e8542e45f316a07487c38c02f8d4d61f21414c598ab6c709089b0cf048eb2c06"
+    },
+    {
+      "from": "Lastenheft_Constitution_Change.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_Constitution_Change.md",
+      "normalizedSha256": "b1056580db941172190a8fa5f2b153db5599900b09032595818d72de2ac09626"
+    },
+    {
+      "from": "Lastenheft_TerminalGui_Migration.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/history/f9a4243c-8b8e-4dec-8433-9620618b2f73/Lastenheft_TerminalGui_Migration.original.txt",
+      "normalizedSha256": "522d54fe6ae804a12ac8c4b8bcf45c304027bdd63612e972a34bbf1ef51e4f47",
+      "navigationPath": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md",
+      "navigationNormalizedSha256": "84280f34bede021aa8ea6e2513ee157c81375414d4f454440e78a96fa7142766"
+    },
+    {
+      "from": "Lastenheft_SQLite_ViewQuery_Bugfix.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_SQLite_ViewQuery_Bugfix.md",
+      "normalizedSha256": "e87695f309d7e361e66466bca53d79bf1580bbead9a8a2d52d71c7ea8992a4f4"
+    },
+    {
+      "from": "Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md",
+      "normalizedSha256": "05e1d6561c7ab23b5e4ed268a7a6308da12f64263fb5f85afbe0958ac8b31412"
+    }
+  ],
+  "archiveFeatureProof": {
+    "path": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/series-receipt.json",
+    "normalizedSha256": "9b76b5eb4fc39f886a38f5cc31f3b7f0f70d74cd0389cef34ce506555b03cee5"
+  }
 }
