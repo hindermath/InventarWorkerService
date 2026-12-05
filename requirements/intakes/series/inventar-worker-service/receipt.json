@@ -54,7 +54,7 @@
     },
     {
       "from": "Lastenheft_TerminalGui_Migration.md",
-      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/history/f9a4243c-8b8e-4dec-8433-9620618b2f73/Lastenheft_TerminalGui_Migration.original.txt",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/terminal-gui.original.txt",
       "normalizedSha256": "522d54fe6ae804a12ac8c4b8bcf45c304027bdd63612e972a34bbf1ef51e4f47",
       "navigationPath": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md",
       "navigationNormalizedSha256": "84280f34bede021aa8ea6e2513ee157c81375414d4f454440e78a96fa7142766"
