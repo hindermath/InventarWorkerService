@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.1",
-  "receiptId": "cbdc8422-067c-42f1-be13-40388e4aec57",
+  "receiptId": "11521130-3c18-4d23-a698-8e057f91d3dc",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.1.1"
   },
-  "createdAt": "2026-07-23T14:32:12Z",
+  "createdAt": "2026-12-05T21:48:36Z",
   "status": "ReadyForReview",
   "target": {
     "path": "Lastenheft_TG_Migration_CtrlWorkerServiceCmdlet.md",
-    "normalizedSha256": "bca3cf505503fe10c3504e6c03a1e8c6922e10121fe2b3b9610b82de110934aa"
+    "normalizedSha256": "5d1920e6cc56f79929fd1d993c995b01cfac2b40a195771bdecfe4be749be9be"
   },
   "sources": [
     {
@@ -66,16 +66,19 @@
   "authorityEvidence": "Default: Dieser Authoring-Lauf erteilt keine Remote-Schreib- oder Lieferautoritaet fuer spaetere Feature-Laeufe.",
   "promptState": "Enabled",
   "nextAction": "$speckit-intake-review Lastenheft_TG_Migration_CtrlWorkerServiceCmdlet.md",
-  "provenanceMode": "LegacyAdoption",
+  "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "N/A",
-    "targetNormalizedSha256": "N/A"
+    "receiptPath": "specs/intake-authoring-receipts/history/tg-migration-ctrlworkerservicecmdlet-cbdc8422-067c-42f1-be13-40388e4aec57.json",
+    "receiptNormalizedSha256": "2afeb96f2ca17aac432993f8a5257772aca4565d3560a99262b25153d5b910ff",
+    "targetNormalizedSha256": "bca3cf505503fe10c3504e6c03a1e8c6922e10121fe2b3b9610b82de110934aa",
+    "archiveTargetPath": "specs/intake-authoring-archive/11521130-3c18-4d23-a698-8e057f91d3dc/cbdc8422-067c-42f1-be13-40388e4aec57/target.md",
+    "archiveReceiptPath": "specs/intake-authoring-archive/11521130-3c18-4d23-a698-8e057f91d3dc/cbdc8422-067c-42f1-be13-40388e4aec57/receipt.json"
   },
   "legacyAdoption": {
-    "evidenceType": "GitBlob",
-    "priorTargetNormalizedSha256": "dc2c947bd12bcc2044a778a09e5e5e6eaac17aa74b63f4025133aadb32fdc2fa",
-    "priorGitBlob": "4d448dd1b56ba24aec210743758124adfcbf721b"
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Aktueller Nutzerauftrag: Creator-Normalisierung und Review der aktiven C#-Level-2- und cc65-Intakes."
+  "updateAuthorityEvidence": "Authorized local Intake corrections; navigation-only repair after moving the completed overview. No change to execution authority, readiness, or completion gates."
 }

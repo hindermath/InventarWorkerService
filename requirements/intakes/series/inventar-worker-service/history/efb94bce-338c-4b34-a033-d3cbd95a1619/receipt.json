@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "efb94bce-338c-4b34-a033-d3cbd95a1619",
+  "seriesId": "6e617b77-9ce9-4e4c-91cc-8cd077e0ba7c",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.6"
+  },
+  "createdAt": "2026-12-05T21:45:10Z",
+  "operation": {
+    "operationId": "f9a4243c-8b8e-4dec-8433-9620618b2f73",
+    "type": "Update",
+    "authorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/inventar-worker-service/manifest.json",
+    "normalizedSha256": "6122b30afc524632242cca3141a3ce005d3e729e075f7ca536c57435b6ddbd53"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series/inventar-worker-service/history/f9a4243c-8b8e-4dec-8433-9620618b2f73/receipt.json",
+    "receiptNormalizedSha256": "126706df237aeb2588e5f7a9b2d6c5acbd49e2ae3de09bf40f64647e1ca403ee",
+    "manifestArchivePath": "requirements/intakes/series/inventar-worker-service/history/f9a4243c-8b8e-4dec-8433-9620618b2f73/manifest.json",
+    "manifestArchiveSha256": "f3a1173cad53675f1889b7f7ac646f956f1dc28acdbe41e7be62dfad57a2857a"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "evidenceChange": {
+    "path": "Lastenheft_Abarbeitungsreihenfolge.md",
+    "normalizedSha256": "0bc72ddf4632eae8f7aa53c8e8c99ae469a918aedff8fdf6a5035a583c2cbb21",
+    "summary": "Completed archive relocation only; feature proof and document bytes preserved. No status, authority or hard gate change.",
+    "targetCountBefore": 17,
+    "targetCountAfter": 17,
+    "rootCountBefore": 5,
+    "rootCountAfter": 5,
+    "dependencyCountBefore": 12,
+    "dependencyCountAfter": 12,
+    "lifecycleChanges": []
+  },
+  "nextAction": "$speckit-intake-series-status",
+  "archivedRelocations": [
+    {
+      "from": "Lastenheft_Secure-Development-Hardening.002-secure-development-hardening.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
+      "normalizedSha256": "e8542e45f316a07487c38c02f8d4d61f21414c598ab6c709089b0cf048eb2c06"
+    },
+    {
+      "from": "Lastenheft_Constitution_Change.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_Constitution_Change.md",
+      "normalizedSha256": "b1056580db941172190a8fa5f2b153db5599900b09032595818d72de2ac09626"
+    },
+    {
+      "from": "Lastenheft_TerminalGui_Migration.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md",
+      "normalizedSha256": "522d54fe6ae804a12ac8c4b8bcf45c304027bdd63612e972a34bbf1ef51e4f47"
+    },
+    {
+      "from": "Lastenheft_SQLite_ViewQuery_Bugfix.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_SQLite_ViewQuery_Bugfix.md",
+      "normalizedSha256": "e87695f309d7e361e66466bca53d79bf1580bbead9a8a2d52d71c7ea8992a4f4"
+    },
+    {
+      "from": "Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md",
+      "to": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md",
+      "normalizedSha256": "05e1d6561c7ab23b5e4ed268a7a6308da12f64263fb5f85afbe0958ac8b31412"
+    }
+  ],
+  "archiveFeatureProof": {
+    "path": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/series-receipt.json",
+    "normalizedSha256": "9b76b5eb4fc39f886a38f5cc31f3b7f0f70d74cd0389cef34ce506555b03cee5"
+  }
+}

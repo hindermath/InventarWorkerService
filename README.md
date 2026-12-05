@@ -1,4 +1,4 @@
-# InventarWorkerService mit .NET10/C# 14.0 für Service für Windows, macOS und Linux
+# InventarWorkerService mit .NET 11 und C# 15 für Windows, macOS und Linux
 
 <!-- learner-a11y-baseline:start -->
 ## Lernenden- und A11Y-Basis / Learner and A11Y Baseline

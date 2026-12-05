@@ -8,7 +8,7 @@ Use this command to create or update a feature specification.
 2. Fill `spec.md` with prioritized, independently testable user stories.
 3. Define measurable outcomes and explicit edge cases.
 4. Fill the Constitution Alignment section with concrete impacts:
-   - .NET 10 + C# 14.0 toolchain impact
+   - .NET 11 + C# 15.0 toolchain impact
    - NuGet dependency currency impact
    - coverage thresholds (`>=70%`, target `>=80%`)
    - layering/shared logic placement
