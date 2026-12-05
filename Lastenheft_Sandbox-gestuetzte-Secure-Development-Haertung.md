@@ -6,6 +6,39 @@
 **Projekt:** InventarWorkerService  
 **Zielgruppe:** Fachinformatiker*innen in Ausbildung, Entwickler*innen, Reviewer und KI-Agenten
 
+## Lesehilfe / Reading guide
+
+Grundkenntnisse in C# und im Umgang mit Dateien und dem Terminal genügen.
+Spec Kit, Container und Sicherheitsstandards musst du noch nicht kennen.
+Ein Intake ist ein vorbereitendes Lastenheft. Eine Sandbox begrenzt, was
+Programme sehen und ändern dürfen. Ein Mount macht einen ausgewählten Ordner
+in der Sandbox verfügbar. Ein Build übersetzt den Quellcode. Sein Nachweis
+ist ein Protokoll mit dem geprüften Quellstand und Ergebnis. Ein Smoke-Check
+prüft kurz, ob die wichtigsten Funktionen starten. Ein Hash ist ein
+Fingerabdruck einer Datei. CI führt Prüfungen automatisch aus. A11Y steht
+für Barrierefreiheit. CEFR B2 beschreibt ein verständliches Sprachniveau;
+WCAG 2.2 AA ist der Maßstab für veröffentlichte barrierefreie Dokumentation.
+
+Beginne mit Ziel, Eingaben und Nicht-Zielen. `Specify` bereitet nur die
+Spezifikation vor. `Autonomous` braucht einen eigenen Auftrag.
+`LocalImplementation` erlaubt lokale Arbeit, aber keine Veröffentlichung.
+Der Serienstatus `Eligible` ist keine Startfreigabe. Die fachliche
+Voraussetzung ist der dokumentierte Feature-002-Abschluss.
+
+*Basic C#, file and terminal skills are enough. No prior knowledge of Spec
+Kit, containers or security standards is needed. An intake is an initial
+requirements document. A sandbox limits what programs can see or change.
+A mount makes a selected folder available inside it. A build compiles source;
+its log records the revision and result. A smoke check checks that key
+functions start. A hash is a content fingerprint. CI runs checks
+automatically. A11Y means accessibility. CEFR B2 is a readability level;
+WCAG 2.2 AA is the target for published accessible documentation.*
+
+*Start with the goal, inputs and non-goals. Specify prepares only the
+specification. Autonomous needs a separate request. LocalImplementation
+allows local work, not publication. Eligible does not grant permission to
+start. The documented Feature 002 completion remains the prerequisite.*
+
 ## Ziel / Goal
 
 Dieses Lastenheft beschreibt einen spaeteren Spec-Kit-Lauf, der prueft, wie dieses Level-2-Repository sicher, nachvollziehbar und ausbildungsgeeignet in oder mit der `absdd-image-sandbox` bearbeitet werden kann. Der Lauf soll die sichere Entwicklung vorbereiten und dokumentieren, aber in diesem Intake noch keine technische Haertung ausfuehren.
@@ -16,18 +49,33 @@ Dieses Lastenheft beschreibt einen spaeteren Spec-Kit-Lauf, der prueft, wie dies
 
 | Feld / Field | Wert / Value |
 |---|---|
-| Runtime / Language | .NET 10 / C# 14 multi-project inventory solution: worker/API, harvester, Terminal UI, shared libraries, SQLite/MongoDB/PostgreSQL |
+| Runtime / Language | .NET 11 (`net11.0`, SDK `11.0.100`) / C# 15 als Umsetzungsbasis: Worker/API, Harvester, Terminal-UI, gemeinsame Bibliotheken, SQLite/MongoDB/PostgreSQL |
 | Build & Test Baseline | dotnet restore/build/test on InventarWorkerService.sln; MSTest unit/integration tests; Playwright setup when required |
 | Docs / A11Y Baseline | DocFX output and learner-facing docs require text-oriented A11Y review; generated api/ and _site/ remain build artefacts |
 | Statistics Baseline | Manual conservative 80; repo-specific Thorsten-Solo 100 lines/workday unless all agent files change it |
 | Agent Surfaces | AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md, Spec-Kit surfaces |
+
+## Build-Nachweise wiederverwenden / Reuse build evidence
+
+Der [native macOS-ARM64-Build in PR #123](https://github.com/hindermath/InventarWorkerService/pull/123)
+und der ABS-DD-Release-Build vom 5. Dezember 2026 sind getrennte Nachweise.
+In ABS-DD bestand `InventarWorkerService.sln` für Commit `b5ef3253473d9017847618ca343a13bc6211166b`
+unter Linux/ARM64 mit SDK `11.0.100`, Image-ID `9faa59f0483e`
+(Exitcode 0, 1 Build-Warnungen; Protokoll-SHA-256 `0f21b1455f9c27632fe3829c6377772d2d58ab2375f67afc5ecdc67b6d6552dd`).
+Der ABS-DD-Build belegt den damaligen `net11.0`-/C#-14-Stand, nicht die Umstellung auf C# 15. Ältere .NET-10-Belege gelten nur für ihren jeweiligen Quellcommit.
+Einen gebundenen Build nicht wiederholen. Tests, Smoke-Checks und
+Projektfreigabe bleiben getrennt nachzuweisen.
+
+*Reuse the native build and the separately recorded ABS-DD build only for
+their matching revision, platform and purpose. The ABS-DD build covers the previous `net11.0`/C# 14 revision, not the change to C# 15. Tests, smoke checks and
+project approval need separate evidence.*
 
 ## Eingaben / Inputs
 
 - Zentrale Richtlinie `docs/secure-development/Richtlinie_Sichere-Entwicklung.md`.
 - `docs/secure-development/checklisten/CL_12_Agentische-KI-Sandbox.md`.
 - `docs/secure-development/mitgeltende-dokumente/Leitlinie_Sichere-Entwicklungs-Sandbox.md`.
-- Vorhandenes `Lastenheft_Secure-Development-Hardening.md` dieses Repositories.
+- [Archivierter Feature-002-Intake](specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md) als bindender fachlicher Vorgänger (`HardCompletionGate`).
 - Die acht Governance-Presets: `security-governance`, `architecture-governance`, `isaqb-architecture-governance`, `a11y-governance`, `cross-platform-governance`, `agent-parity-governance`, `autonomous-run-governance`, `parallel-autonomous-run-governance`.
 - Sandbox-Kontext `container-images/absdd-image-sandbox`.
 
@@ -61,7 +109,7 @@ Dieses Lastenheft beschreibt einen spaeteren Spec-Kit-Lauf, der prueft, wie dies
 ## Akzeptanzkriterien / Acceptance Criteria
 
 - `spec.md`, `plan.md` und `tasks.md` eines spaeteren Spec-Kit-Laufs nennen die Sandbox-Anwendbarkeit und Evidenzpfade.
-- `Lastenheft_Secure-Development-Hardening.md` bleibt als fachlicher Vorlaeufer erhalten.
+- Der archivierte Feature-002-Intake bleibt der bindende fachliche Vorgänger. Eine dokumentierte Berechtigung zum Start ist weiterhin erforderlich.
 - Keine projektspezifischen Secrets oder privaten Host-Pfade werden in versionierte Dateien uebernommen.
 - Der Lauf entscheidet nachvollziehbar, ob und wie `absdd-image-sandbox` fuer dieses Projekt genutzt werden kann.
 - Falls ein Pruefpunkt nicht greift, steht `N/A` mit kurzer Begruendung im jeweiligen Artefakt.
@@ -77,9 +125,9 @@ Beruecksichtige:
 - Richtlinie Sichere Entwicklung.
 - CL_12 Agentische KI in Sandbox-Umgebungen.
 - Leitlinie_Sichere-Entwicklungs-Sandbox.md.
-- Lastenheft_Secure-Development-Hardening.md dieses Repositories.
+- specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md (abgeschlossener, bindender Vorgänger).
 - Alle acht Governance-Presets mit auditfaehigen Applicable/N/A/Open-Entscheidungen.
-- Projektkontext: .NET 10 / C# 14 multi-project inventory solution: worker/API, harvester, Terminal UI, shared libraries, SQLite/MongoDB/PostgreSQL.
+- Projektkontext: .NET 11 (`net11.0`, SDK `11.0.100`) / C# 15 als Umsetzungsbasis: Worker/API, Harvester, Terminal-UI, gemeinsame Bibliotheken, SQLite/MongoDB/PostgreSQL.
 - Build/Test-Baseline: dotnet restore/build/test on InventarWorkerService.sln; MSTest unit/integration tests; Playwright setup when required.
 - Dokumentations- und A11Y-Basis: DocFX output and learner-facing docs require text-oriented A11Y review; generated api/ and _site/ remain build artefacts.
 - Keine Secrets, privaten Host-Pfade oder lokalen Nutzerprofile in versionierte Dateien uebernehmen.

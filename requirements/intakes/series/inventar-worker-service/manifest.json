@@ -7,7 +7,7 @@
   "status": "Active",
   "orderedTargets": [
     {
-      "path": "Lastenheft_Secure-Development-Hardening.002-secure-development-hardening.md",
+      "path": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
       "role": "Primary",
       "normalizedSha256": "e8542e45f316a07487c38c02f8d4d61f21414c598ab6c709089b0cf048eb2c06",
       "status": "Completed"
@@ -15,7 +15,7 @@
     {
       "path": "Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
       "role": "OrderedMember",
-      "normalizedSha256": "3166f34e5d7003cfe28738785c322e3c3fd1431b7e2dec80c738cf0ec342268d",
+      "normalizedSha256": "4c17cb90bd92e1622693c49a93c90473c8aa2974f17d6ef72d56af95f2ba35c7",
       "status": "Eligible"
     },
     {
@@ -33,19 +33,19 @@
     {
       "path": "Lastenheft_TG_Migration_InventarViewerApp.md",
       "role": "OrderedMember",
-      "normalizedSha256": "9e4054f42c0d091efe7f7940b8dc6855e899a9926cd7c8feabcc3d52e9fc72a0",
+      "normalizedSha256": "1b351d2a73816382822d719871c1e72884dc6ea4ce7f134e2520868bb3631870",
       "status": "Blocked"
     },
     {
       "path": "Lastenheft_TG_Migration_CtrlWorkerServiceCmdlet.md",
       "role": "OrderedMember",
-      "normalizedSha256": "bca3cf505503fe10c3504e6c03a1e8c6922e10121fe2b3b9610b82de110934aa",
+      "normalizedSha256": "5d1920e6cc56f79929fd1d993c995b01cfac2b40a195771bdecfe4be749be9be",
       "status": "Blocked"
     },
     {
       "path": "Lastenheft_TG_Migration_CtrlWorkerServiceApp.md",
       "role": "OrderedMember",
-      "normalizedSha256": "d0431f7a5c02730f7c1141c1ce9d61a8aca328a3c554dd13e6318ac5bbf8675c",
+      "normalizedSha256": "70fc3588605ef4d469858fe9f386d6279f1c791e9f45c05ed9bde0f5abf33f5c",
       "status": "Blocked"
     },
     {
@@ -85,40 +85,40 @@
       "status": "Blocked"
     },
     {
-      "path": "Lastenheft_Constitution_Change.md",
+      "path": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_Constitution_Change.md",
       "role": "OrderedMember",
       "normalizedSha256": "b1056580db941172190a8fa5f2b153db5599900b09032595818d72de2ac09626",
       "status": "Completed"
     },
     {
-      "path": "Lastenheft_TerminalGui_Migration.md",
+      "path": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md",
       "role": "OrderedMember",
-      "normalizedSha256": "522d54fe6ae804a12ac8c4b8bcf45c304027bdd63612e972a34bbf1ef51e4f47",
+      "normalizedSha256": "84280f34bede021aa8ea6e2513ee157c81375414d4f454440e78a96fa7142766",
       "status": "Completed"
     },
     {
-      "path": "Lastenheft_SQLite_ViewQuery_Bugfix.md",
+      "path": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_SQLite_ViewQuery_Bugfix.md",
       "role": "OrderedMember",
       "normalizedSha256": "e87695f309d7e361e66466bca53d79bf1580bbead9a8a2d52d71c7ea8992a4f4",
       "status": "Completed"
     },
     {
-      "path": "Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md",
+      "path": "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md",
       "role": "OrderedMember",
       "normalizedSha256": "05e1d6561c7ab23b5e4ed268a7a6308da12f64263fb5f85afbe0958ac8b31412",
       "status": "Completed"
     }
   ],
   "roots": [
-    "Lastenheft_Secure-Development-Hardening.002-secure-development-hardening.md",
-    "Lastenheft_Constitution_Change.md",
-    "Lastenheft_TerminalGui_Migration.md",
-    "Lastenheft_SQLite_ViewQuery_Bugfix.md",
-    "Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md"
+    "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
+    "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_Constitution_Change.md",
+    "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_TerminalGui_Migration.md",
+    "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_SQLite_ViewQuery_Bugfix.md",
+    "specs/intake-authoring-archive/series/inventar-worker-service/legacy-completed/Lastenheft_PostgreSQL_Implementation.001-pgsql-paritaet.md"
   ],
   "dependencies": [
     {
-      "from": "Lastenheft_Secure-Development-Hardening.002-secure-development-hardening.md",
+      "from": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
       "to": "Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
       "kind": "HardCompletionGate",
       "binding": true
@@ -193,5 +193,13 @@
   "evidencePaths": [
     "Lastenheft_Abarbeitungsreihenfolge.md",
     "requirements/intake-governance-config.json"
+  ],
+  "featureEvidence": [
+    {
+      "intakePath": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
+      "featurePath": "specs/002-secure-development-hardening",
+      "proofKind": "ReviewedLegacyMapping",
+      "reviewed": true
+    }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.1",
-  "receiptId": "be2f2566-e882-4398-8f8e-6d1c68d36f93",
+  "receiptId": "3a475f04-79ab-4e09-af62-66fd650ad2ad",
   "generator": {
     "preset": "intake-authoring-governance",
     "version": "0.1.1"
   },
-  "createdAt": "2026-07-23T14:32:12Z",
+  "createdAt": "2026-12-05T21:45:10Z",
   "status": "ReadyForReview",
   "target": {
     "path": "Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
-    "normalizedSha256": "3166f34e5d7003cfe28738785c322e3c3fd1431b7e2dec80c738cf0ec342268d"
+    "normalizedSha256": "4c17cb90bd92e1622693c49a93c90473c8aa2974f17d6ef72d56af95f2ba35c7"
   },
   "sources": [
     {
@@ -20,6 +20,26 @@
       "path": "N/A",
       "normalizedSha256": "0eb3177a72df3e17c09828a1eca197656785500945aa62405a46acd351edd5f5",
       "gitBlob": "67d687695af8686857070784a2d171da0f5d1a03"
+    },
+    {
+      "kind": "File",
+      "label": "Completed Feature 002 mandatory predecessor",
+      "location": "Repository",
+      "path": "specs/intake-authoring-archive/series/inventar-worker-service/002-secure-development-hardening/Lastenheft_Secure-Development-Hardening.md",
+      "requestedUrl": "N/A",
+      "finalUrl": "N/A",
+      "retrievedAt": "N/A",
+      "httpStatus": "N/A",
+      "contentType": "N/A",
+      "contentLength": "N/A",
+      "etag": "N/A",
+      "lastModified": "N/A",
+      "redirectChain": [],
+      "rawSha256": "N/A",
+      "normalizedSha256": "e8542e45f316a07487c38c02f8d4d61f21414c598ab6c709089b0cf048eb2c06",
+      "gitBlob": "N/A",
+      "proofBoundary": "ManifestHardCompletionGate",
+      "order": 2
     }
   ],
   "profile": "level2-lastenheft",
@@ -63,19 +83,22 @@
     "autonomousInvocation": "$speckit-autonomous"
   },
   "deliveryAuthority": "LocalImplementation",
-  "authorityEvidence": "Default: Dieser Authoring-Lauf erteilt keine Remote-Schreib- oder Lieferautoritaet fuer spaetere Feature-Laeufe.",
+  "authorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery.",
   "promptState": "Enabled",
   "nextAction": "$speckit-intake-review Lastenheft_Sandbox-gestuetzte-Secure-Development-Haertung.md",
-  "provenanceMode": "LegacyAdoption",
+  "provenanceMode": "Supersession",
   "supersedes": {
-    "receiptPath": "N/A",
-    "targetNormalizedSha256": "N/A"
+    "receiptPath": "specs/intake-authoring-receipts/history/sandbox-gestuetzte-secure-development-haertung-1580a1f2-f984-40fa-8eee-a7c5e79520ca.json",
+    "receiptNormalizedSha256": "1578c5d598bb6d3a88d5c3332c6949f32ef7b4de056c5503832314d981d11705",
+    "targetNormalizedSha256": "9e4dbe9b7564ced3f427052b816c681363c8ac54687eb80a5173907ad4d8ae3f",
+    "archiveTargetPath": "specs/intake-authoring-archive/7eb56cac-3b44-4883-ad3d-271c3f85fc65/1580a1f2-f984-40fa-8eee-a7c5e79520ca/target.md",
+    "archiveReceiptPath": "specs/intake-authoring-archive/7eb56cac-3b44-4883-ad3d-271c3f85fc65/1580a1f2-f984-40fa-8eee-a7c5e79520ca/receipt.json"
   },
   "legacyAdoption": {
-    "evidenceType": "GitBlob",
-    "priorTargetNormalizedSha256": "0eb3177a72df3e17c09828a1eca197656785500945aa62405a46acd351edd5f5",
-    "priorGitBlob": "67d687695af8686857070784a2d171da0f5d1a03"
+    "evidenceType": "N/A",
+    "priorTargetNormalizedSha256": "N/A",
+    "priorGitBlob": "N/A"
   },
   "updateAuthorized": true,
-  "updateAuthorityEvidence": "Aktueller Nutzerauftrag: Creator-Normalisierung und Review der aktiven C#-Level-2- und cc65-Intakes."
+  "updateAuthorityEvidence": "Thorsten asked to correct the reviewed intakes locally on 2026-12-05. No execution, baseline approval, deployment, commit, or remote delivery."
 }

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0",
+  "documentType": "IntakeSeriesReceipt",
+  "receiptId": "6395c2b1-69fa-4370-96c7-17f33dc6cc94",
+  "seriesId": "6e617b77-9ce9-4e4c-91cc-8cd077e0ba7c",
+  "generator": {
+    "preset": "intake-sequencing-governance",
+    "version": "0.2.6"
+  },
+  "createdAt": "2026-12-05T13:51:38Z",
+  "operation": {
+    "operationId": "a19f906a-284a-4324-908b-ae868c178165",
+    "type": "Update",
+    "authorityEvidence": "Explicit instruction from Thorsten on 2026-12-05 to update existing intakes locally and reuse matching build evidence. No review, release, remote delivery, or baseline approval."
+  },
+  "status": "Ready",
+  "manifest": {
+    "path": "requirements/intakes/series/inventar-worker-service/manifest.json",
+    "normalizedSha256": "f3a1173cad53675f1889b7f7ac646f956f1dc28acdbe41e7be62dfad57a2857a"
+  },
+  "supersedes": {
+    "receiptPath": "requirements/intakes/series/inventar-worker-service/history/a19f906a-284a-4324-908b-ae868c178165/receipt.json",
+    "receiptNormalizedSha256": "ae47772a170eee4e5ca2e671c765390f49940bf321d39b128d1a087f88a685f1",
+    "manifestArchivePath": "requirements/intakes/series/inventar-worker-service/history/a19f906a-284a-4324-908b-ae868c178165/manifest.json",
+    "manifestArchiveSha256": "e7d6a5d82a1375c9a866a613447084cd320dcb58cce754124280c5b2c01dff98"
+  },
+  "tombstone": {
+    "path": "N/A",
+    "normalizedSha256": "N/A"
+  },
+  "evidenceChange": {
+    "path": "Lastenheft_Abarbeitungsreihenfolge.md",
+    "normalizedSha256": "9bf22953711a4f51883a55c1d2a7f638d7785c345d518b28d8129acb2ec62215",
+    "summary": "Korrigiert den Feature-002-Abschluss auf MergeAndSync mit 122/122 und ergaenzt eine vollstaendige text-first Seriensicht mit zusaetzlichem Mermaid-Diagramm.",
+    "targetCountBefore": 17,
+    "targetCountAfter": 17,
+    "rootCountBefore": 5,
+    "rootCountAfter": 5,
+    "dependencyCountBefore": 12,
+    "dependencyCountAfter": 12,
+    "lifecycleChanges": []
+  },
+  "nextAction": "$speckit-intake-series-status"
+}
