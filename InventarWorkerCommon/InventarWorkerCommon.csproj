@@ -22,7 +22,7 @@
       <PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.0" />
       <PackageReference Include="System.ServiceProcess.ServiceController" Version="11.0.0" />
       <PackageReference Include="Universe.CpuUsage" Version="2.2.778.893" />
-      <PackageReference Include="YamlDotNet" Version="18.1.0" />
+      <PackageReference Include="YamlDotNet" Version="18.1.1" />
     </ItemGroup>
 
 </Project>
