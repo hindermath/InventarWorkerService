@@ -11,13 +11,13 @@ Git-bound inventory and activity; not a measure of quality, learning performance
 | --- | --- |
 | Textdateien / Text files | 1795 |
 | Textzeilen / Text lines | 249308 |
-| Aktivtage / Active days | 100 |
-| Stichtag / As of | 2026-12-05 |
-| Fensterbeginn / Window start | 2025-12-07 |
+| Aktivtage / Active days | 99 |
+| Stichtag / As of | 2026-12-07 |
+| Fensterbeginn / Window start | 2025-12-14 |
 | Zeitzone / Time zone | UTC |
 
 Quellrevision / Source revision:
-5ba94712de787589e5c28c19c3babcafc33b14ed
+51c3388b4444dab434386fc6ddbfd5f8fe7aa41d
 
 ### Artefakte / Artifacts
 
@@ -38,31 +38,29 @@ EN: Cells show gross changes per day, not hours. Exact daily values follow.
 0=0; 1=1..79; 2=80..399; 3=400..1599; 4=1600+; -=zukuenftig/future
 
 ```text
-Wochen / Weeks 01..26 | 2025-12-07..2026-06-06
-So/Su  2 3 0 0 0 0 0 0 0 0 0 0 0 4 0 4 0 0 2 4 0 0 0 0 0 0
-Mo/Mo  1 0 0 0 0 0 0 0 3 0 0 0 0 0 0 0 2 0 1 4 0 4 0 0 0 0
-Di/Tu  0 2 0 0 0 0 0 0 0 0 0 0 0 2 0 0 3 0 0 0 0 3 0 0 3 0
-Mi/We  0 0 0 0 0 2 2 0 0 0 0 0 0 0 0 1 0 0 0 3 0 2 0 0 0 2
-Do/Th  0 0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 4 0 0 0 4 0 0 0 1 0
-Fr/Fr  0 0 0 0 0 1 2 0 2 0 0 0 0 0 0 2 0 0 2 4 0 0 0 4 2 2
-Sa/Sa  0 0 0 0 0 0 1 2 0 0 0 0 0 0 0 2 0 2 4 0 0 0 0 0 1 0
+Wochen / Weeks 01..26 | 2025-12-14..2026-06-13
+So/Su  3 0 0 0 0 0 0 0 0 0 0 0 4 0 4 0 0 2 4 0 0 0 0 0 0 0
+Mo/Mo  0 0 0 0 0 0 0 3 0 0 0 0 0 0 0 2 0 1 4 0 4 0 0 0 0 0
+Di/Tu  2 0 0 0 0 0 0 0 0 0 0 0 2 0 0 3 0 0 0 0 3 0 0 3 0 0
+Mi/We  0 0 0 0 2 2 0 0 0 0 0 0 0 0 1 0 0 0 3 0 2 0 0 0 2 0
+Do/Th  0 0 0 0 1 1 0 0 0 0 0 0 0 0 0 4 0 0 0 4 0 0 0 1 0 4
+Fr/Fr  0 0 0 0 1 2 0 2 0 0 0 0 0 0 2 0 0 2 4 0 0 0 4 2 2 0
+Sa/Sa  0 0 0 0 0 1 2 0 0 0 0 0 0 0 2 0 2 4 0 0 0 0 0 1 0 0
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-06-07..2026-12-05
-So/Su  0 4 0 0 0 1 4 3 0 4 0 0 4 4 4 3 0 0 0 0 0 0 0 0 3 0
-Mo/Mo  0 0 0 3 1 4 0 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 2 0 2 1
-Di/Tu  0 0 0 2 0 3 4 4 0 0 0 0 1 4 0 0 0 0 0 0 0 3 0 0 0 0
-Mi/We  0 4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
-Do/Th  4 1 0 0 0 1 4 0 0 4 0 0 0 0 0 0 0 0 0 0 4 0 2 0 0 0
-Fr/Fr  0 4 2 3 4 4 4 1 0 0 0 0 0 4 0 0 0 0 0 0 0 3 4 4 0 0
-Sa/Sa  0 3 0 4 4 0 4 2 0 4 0 0 0 3 4 2 0 0 0 0 0 0 0 0 0 4
+Wochen / Weeks 27..52 | 2026-06-14..2026-12-12
+So/Su  4 0 0 0 1 4 3 0 4 0 0 4 4 4 3 0 0 0 0 0 0 0 0 3 0 0
+Mo/Mo  0 0 3 1 4 0 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 2 0 2 1 1
+Di/Tu  0 0 2 0 3 4 4 0 0 0 0 1 4 0 0 0 0 0 0 0 3 0 0 0 0 -
+Mi/We  4 0 2 0 0 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -
+Do/Th  1 0 0 0 1 4 0 0 4 0 0 0 0 0 0 0 0 0 0 4 0 2 0 0 0 -
+Fr/Fr  4 2 3 4 4 4 1 0 0 0 0 0 4 0 0 0 0 0 0 0 3 4 4 0 0 -
+Sa/Sa  3 0 4 4 0 4 2 0 4 0 0 0 3 4 2 0 0 0 0 0 0 0 0 0 4 -
 ```
 
 | Datum / Date | Hinzu / Added | Entfernt / Removed |
 | --- | ---: | ---: |
-| 2025-12-07 | 100 | 28 |
-| 2025-12-08 | 12 | 9 |
 | 2025-12-14 | 573 | 35 |
 | 2025-12-16 | 107 | 11 |
 | 2026-01-14 | 114 | 3 |
@@ -161,6 +159,7 @@ Sa/Sa  0 3 0 4 4 0 4 2 0 4 0 0 0 3 4 2 0 0 0 0 0 0 0 0 0 4
 | 2026-11-23 | 169 | 72 |
 | 2026-11-30 | 2 | 2 |
 | 2026-12-05 | 3083 | 131 |
+| 2026-12-07 | 2 | 2 |
 
 ### Abdeckung / Coverage
 
