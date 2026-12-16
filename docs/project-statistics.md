@@ -771,6 +771,6 @@ DE: Das Fenster beginnt am 2025-12-21 und endet am 2026-12-16. Es enthaelt 100 a
 | 2026-09 | 37821 |
 | 2026-10 | 2351 |
 | 2026-11 | 63529 |
-| 2026-12 | 3249 |
+| 2026-12 | 3309 |
 
 <!-- project-statistics-v2:end -->
