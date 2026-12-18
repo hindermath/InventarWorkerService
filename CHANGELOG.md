@@ -1,5 +1,82 @@
 # Changelog
 
+## [0.5.0](https://github.com/hindermath/InventarWorkerService/compare/v0.4.0...v0.5.0) (2026-12-18)
+
+
+### Features / Neue Funktionen
+
+* adopt the canonical fifteen-preset governance profile ([800481e](https://github.com/hindermath/InventarWorkerService/commit/800481ee2f90bfa0ca3acfc941f74512976cf293))
+
+
+### Bug Fixes / Fehlerbehebungen
+
+* **deps:** align Swagger generation with OpenAPI 11 dependencies ([4b38b81](https://github.com/hindermath/InventarWorkerService/commit/4b38b818b017527a2882ba66c068a34b7457d075))
+* **deps:** migrate CSV mappings to CsvHelper 34 ([540c2a6](https://github.com/hindermath/InventarWorkerService/commit/540c2a6a006b1986ed3e30631f77155e1ae70137))
+* keep installed matrix hashes stable across checkouts and synchronize evidence ([941c3b5](https://github.com/hindermath/InventarWorkerService/commit/941c3b531d0416f704043df478e029a6f6f16916))
+* **test:** own temporary directories for CSV regression cases ([c57284f](https://github.com/hindermath/InventarWorkerService/commit/c57284f0f02f1cb87cd57ae8b1ccb1aab79c0f5f))
+
+
+### Documentation / Dokumentation
+
+* clarify generated CSV mapping ownership in both languages ([80c8a86](https://github.com/hindermath/InventarWorkerService/commit/80c8a86c405cbd3a1061488617bc50a9833e9e49))
+* refresh dependency update statistics evidence ([8888e29](https://github.com/hindermath/InventarWorkerService/commit/8888e29127a6233bab9bb02e71c7bccb00e257d6))
+* refresh dependency update statistics evidence ([a9f8f89](https://github.com/hindermath/InventarWorkerService/commit/a9f8f8915936d95edb552cfb74a8cd62eb36e02f))
+* refresh dependency update statistics evidence ([1beb6dd](https://github.com/hindermath/InventarWorkerService/commit/1beb6ddc0d10d12051249086354cdc91f20291c4))
+* refresh dependency update statistics evidence ([f50792e](https://github.com/hindermath/InventarWorkerService/commit/f50792ecda6e88caff3496415dfea1ff17f1b7b2))
+* refresh dependency update statistics evidence ([757a367](https://github.com/hindermath/InventarWorkerService/commit/757a36731dfeb8fdaa070d4aaacfbc9545793e3a))
+* refresh dependency update statistics evidence ([bdbc61c](https://github.com/hindermath/InventarWorkerService/commit/bdbc61cb1c6af94f85ddaac76a39811783abb839))
+* refresh dependency update statistics evidence ([ad89771](https://github.com/hindermath/InventarWorkerService/commit/ad89771991b23b7549fbccd8e6ed819dbb852716))
+* refresh dependency update statistics evidence ([1a23306](https://github.com/hindermath/InventarWorkerService/commit/1a233064f97f0007283fe69218e46d951d415d16))
+* refresh dependency update statistics evidence ([916cd35](https://github.com/hindermath/InventarWorkerService/commit/916cd35110efb573417a3cd478b7248304d07382))
+* refresh dependency update statistics evidence ([613136c](https://github.com/hindermath/InventarWorkerService/commit/613136c4b40f0ea4608a22c29e19bace1b04dd5d))
+* refresh dependency update statistics evidence ([0bfda71](https://github.com/hindermath/InventarWorkerService/commit/0bfda7184f507a728fd1d0113c449173ee65f3ea))
+* refresh governed project statistics for fleet alignment ([535ae89](https://github.com/hindermath/InventarWorkerService/commit/535ae897fea89b3bb83d046689be35aa840b8216))
+* refresh installed project statistics for the dependency update ([db749e7](https://github.com/hindermath/InventarWorkerService/commit/db749e76d5f84b6d29c897de64b9050f4213175b))
+* refresh installed project statistics for the dependency update ([103239c](https://github.com/hindermath/InventarWorkerService/commit/103239c3d1332d0fdb25692c1aa90eb232886c5a))
+* refresh installed project statistics for the dependency update ([6648fa0](https://github.com/hindermath/InventarWorkerService/commit/6648fa0df55a64181631612bc14d0b749f54333e))
+* refresh installed project statistics for the updated presets ([1a5144f](https://github.com/hindermath/InventarWorkerService/commit/1a5144fd6489fc96245b971e58daeead4742c7a6))
+* refresh installed project statistics for the updated presets ([60b27a5](https://github.com/hindermath/InventarWorkerService/commit/60b27a593e78a1154c2eaa54a10b2f14204686da))
+* refresh installed project statistics for the updated presets ([67cc7b9](https://github.com/hindermath/InventarWorkerService/commit/67cc7b98d6961a250fc8a940a38bbd5e5cde88f7))
+* refresh installed project statistics for the updated presets ([4014ed3](https://github.com/hindermath/InventarWorkerService/commit/4014ed363979222b3eb082f3755df2fa1e878db7))
+* refresh installed project statistics proof for SDK 11 ([015e5a4](https://github.com/hindermath/InventarWorkerService/commit/015e5a49803ccf74e52edf472fa4268d8e3381c2))
+* refresh Profile 2 after .NET SDK 11 selection ([06bc72a](https://github.com/hindermath/InventarWorkerService/commit/06bc72a7a6559621b93ef5f8ddb115a3c9e80c6f))
+* refresh Profile 2 for Dependabot PR [#137](https://github.com/hindermath/InventarWorkerService/issues/137) ([90d02c2](https://github.com/hindermath/InventarWorkerService/commit/90d02c2d803c1499a81e2465805340ae71b85b22))
+* refresh Profile 2 for the dependency update ([ca2191e](https://github.com/hindermath/InventarWorkerService/commit/ca2191ec1c3e97de684d731325b28da7b9287753))
+* refresh Profile 2 for the dependency update ([9310a90](https://github.com/hindermath/InventarWorkerService/commit/9310a903a35083f1ca04082cfcc58f6072fb3913))
+* refresh Profile 2 for the dependency update ([cb7f969](https://github.com/hindermath/InventarWorkerService/commit/cb7f9694b6dd261048dbaa72544e07395a86a568))
+* refresh Profile 2 statistics for CI action updates ([51c3388](https://github.com/hindermath/InventarWorkerService/commit/51c3388b4444dab434386fc6ddbfd5f8fe7aa41d))
+* refresh Profile 2 statistics for NuGet patch updates ([d654ed1](https://github.com/hindermath/InventarWorkerService/commit/d654ed1f5cda62e35acba19d5a9b2f83d1b49b20))
+* refresh project statistics after preset updates ([e0890b2](https://github.com/hindermath/InventarWorkerService/commit/e0890b2607d223ac2c15c9b4cd1b19650e0df602))
+* refresh project statistics after preset updates ([0ae025b](https://github.com/hindermath/InventarWorkerService/commit/0ae025b715bf49f39726a5caacbb6a02cda8ecb6))
+* refresh project statistics after preset updates ([df74795](https://github.com/hindermath/InventarWorkerService/commit/df74795675ddcb767c8764b132d2e42e12ce197f))
+* refresh project statistics after preset updates ([1f1301e](https://github.com/hindermath/InventarWorkerService/commit/1f1301e6392012063f4236ffb069bd871c0ec4ad))
+* refresh project statistics after preset updates ([5581691](https://github.com/hindermath/InventarWorkerService/commit/55816911dc2a613a47017f53fd3c95580304eb81))
+* refresh project statistics for fleet alignment ([411e016](https://github.com/hindermath/InventarWorkerService/commit/411e016f168b182d9a5b62f2fbc6b3e644c7549b))
+* refresh reproducible statistics for CI action updates ([3fa9009](https://github.com/hindermath/InventarWorkerService/commit/3fa9009d8d0004e9e4e1515bcf5d1b877d2c8b6a))
+* refresh reproducible statistics for NuGet patch updates ([6f8d459](https://github.com/hindermath/InventarWorkerService/commit/6f8d4596dbe5fb231d956737269923276ae538a6))
+* refresh statistics for dependency update ([e926964](https://github.com/hindermath/InventarWorkerService/commit/e926964899718924b9ea91d195ef3f9fe6899923))
+* regenerate Profile 2 after evidence refresh ([1ae4136](https://github.com/hindermath/InventarWorkerService/commit/1ae4136d659923feb7908ea091b6ff42869aa6e0))
+* regenerate Profile 2 after evidence refresh ([cb9862c](https://github.com/hindermath/InventarWorkerService/commit/cb9862c900a58fdf8934e974aa44aeb2ba537264))
+* regenerate Profile 2 after evidence refresh ([681fc1c](https://github.com/hindermath/InventarWorkerService/commit/681fc1cc4e65146b0e3f23d8030159a8ae063d08))
+* regenerate Profile 2 after evidence refresh ([3befa03](https://github.com/hindermath/InventarWorkerService/commit/3befa03c35f559073cab60799d87702b9dd71566))
+* regenerate Profile 2 after evidence refresh ([d6f0692](https://github.com/hindermath/InventarWorkerService/commit/d6f0692a6b1bfd874dda804ca461b0fb0dce8f4c))
+* regenerate Profile 2 after evidence refresh ([d7739c3](https://github.com/hindermath/InventarWorkerService/commit/d7739c342be1cd1abcb73157f9ce91590e6f1065))
+* regenerate Profile 2 after evidence refresh ([b0cfce5](https://github.com/hindermath/InventarWorkerService/commit/b0cfce51f561304edece747a0b5e600a64fc7c67))
+* regenerate Profile 2 after evidence refresh ([425f1a6](https://github.com/hindermath/InventarWorkerService/commit/425f1a6b747752ef34dbff1ee6227b5e0c726940))
+* regenerate Profile 2 after evidence refresh ([9393cd8](https://github.com/hindermath/InventarWorkerService/commit/9393cd885971054817bed42f03f96da81e28484e))
+* regenerate Profile 2 after evidence refresh ([1d891dd](https://github.com/hindermath/InventarWorkerService/commit/1d891ddd7059bb40243d7f7d0132cc354b25f784))
+
+
+### Maintenance / Wartung
+
+* align Dependabot NuGet updates with current main ([76f1c4a](https://github.com/hindermath/InventarWorkerService/commit/76f1c4aa302f2c1accce237d2bb2858f1ac6271f))
+* align fleet maintenance, governance and security guidance ([791dbdd](https://github.com/hindermath/InventarWorkerService/commit/791dbddb524aac8e18491218a5b15baefb26c759))
+* align fleet maintenance, governance and security guidance ([8ca7bfd](https://github.com/hindermath/InventarWorkerService/commit/8ca7bfd6ced73aec70078af52d1839bb2776b305))
+* **deps:** bump astral-sh/setup-uv ([f5a48d1](https://github.com/hindermath/InventarWorkerService/commit/f5a48d1077207b44baf28522474b05e033bf3eee))
+* **deps:** bump astral-sh/setup-uv from 10.3.3 to 10.4.0 in the github-actions-minor-patch group ([4b209e2](https://github.com/hindermath/InventarWorkerService/commit/4b209e221db45eb29276148dd77ee5c4820b39c6))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([a56ad3d](https://github.com/hindermath/InventarWorkerService/commit/a56ad3d4f7c81fe4fd71d826750ef3d4b89107db))
+* update Assurance to v0.1.11 and Project Statistics to v0.1.5 ([606b32d](https://github.com/hindermath/InventarWorkerService/commit/606b32da3c0b5d213c9c16ebdf58be105abec18c))
+
 ## [0.4.0](https://github.com/hindermath/InventarWorkerService/compare/v0.3.0...v0.4.0) (2026-11-22)
 
 
