@@ -1143,55 +1143,21 @@ Projektstart: 26.06.2025 (Geburtstag und 1. Urlaubstag)
 Funktionsumfang abgeschlossen: 16.11.2025
 Implementierung abgeschlossen: TT.MM.JJJJ
 
+<!-- fleet-standard-2026-12 -->
 ## Spec-Kit-Governance-Presets / Spec Kit Governance Presets
 
-Das registrierte Standardprofil dieser Workspace-Familie umfasst auf Level 0,
-Level 1 und Level 2 alle acht Governance-Presets. Eine Teilmenge ist nur als
-begründete, dokumentierte Projektausnahme zulässig.
+DE: Das verbindliche Profil `constitution-fifteen-governance-presets`
+enthält 15 Presets. [Die Projektverfassung](constitution.md) nennt die
+Versionen und Prioritäten. Prüfe den lokalen Stand mit `specify preset list`.
+Frühere Pilotberichte dokumentieren den damaligen Stand. Eine Installation
+startet keinen autonomen Lauf und erteilt keine Freigabe.
 
-Standard-Preset-Set:
-
-- `security-governance` v0.6.1, Priority 10
-- `architecture-governance` v0.5.1, Priority 20
-- `isaqb-architecture-governance` v0.2.1, Priority 30
-- `a11y-governance` v0.4.1, Priority 40
-- `cross-platform-governance` v0.2.1, Priority 50
-- `agent-parity-governance` v0.4.0, Priority 60
-- `autonomous-run-governance` v0.4.2, Priority 70
-- `parallel-autonomous-run-governance` v0.2.1, Priority 80
-
-Die ursprünglichen sechs Presets sind seit 2026-05-04 im `github/spec-kit`
-Community-Katalog enthalten; `autonomous-run-governance` v0.2.2 wurde dort am
-2026-07-17 verifiziert. `parallel-autonomous-run-governance` v0.2.1 wurde mit
-`github/spec-kit#3591` für den Katalog eingereicht. Installation startet keinen
-autonomen oder parallelen Lauf und erteilt keine zusätzlichen Rechte.
-
-Alle acht Presets erzeugen oder verlangen audit-ready Spec-Kit-Run-Evidenz mit
-`Applicable` / `N/A` / `Open`, Begründung, Evidenzpfad, Reviewer, Restrisiko und
-Follow-up. Die Feldtesterkenntnisse ergänzen exakte Head-/Review-/Check-Gates,
-fortsetzbare Closeouts, barrierearme Statusausgabe und geheimnisfreie,
-agentenneutrale Runner-Metadaten.
-
-Nach Installation oder Update prüfen:
-
-```bash
-bash scripts/install-spec-kit-governance-presets.sh --check-only --repo .
-specify preset list
-specify preset info security-governance
-specify preset resolve constitution-template.md
-```
-
-Wenn Presets Projekt-Policy sind, `.specify/presets/` und erzeugte
-Agenten-/Command-Dateien committen; `.specify/presets/.cache/` nicht committen.
-
-*The registered standard profile for this workspace family includes all eight
-governance presets at level 0, level 1, and level 2. A subset requires a
-justified, documented project exception. Installation starts no autonomous or
-parallel run and grants no additional authority. Verify the exact matrix with
-`install-spec-kit-governance-presets.* --check-only` / `-CheckOnly`, then use
-`specify preset list`, `info`, and `resolve` as applicable. Commit
-`.specify/presets/` and generated agent/command files when presets are project
-policy; do not commit `.specify/presets/.cache/`.*
+EN: The required `constitution-fifteen-governance-presets` profile contains
+15 presets. The [project constitution](constitution.md) lists versions and
+priorities. Check the local installation with `specify preset list`.
+Earlier pilot reports describe their historical state. Installation starts
+no autonomous run and grants no approval.
+<!-- /fleet-standard-2026-12 -->
 
 ## Inklusion und Barrierefreiheit / Inclusion and Accessibility
 
@@ -1405,9 +1371,9 @@ Die lebende Projektstatistik steht in `docs/project-statistics.md`. Sie wird rep
 
 ## Secure Development Assurance – Projektintegration / Project Integration
 
-Die erhaltene 13-Preset-Assurance-Basis ergaenzt die bisherigen zwoelf Presets unveraendert. Das aktuelle 14-Preset-Profil ergaenzt Statistik v0.1.0. [Assurance-Integrationsnachweis](docs/maintenance/secure-development-assurance-integration.md).
+Die erhaltene 13-Preset-Assurance-Basis ergaenzt die bisherigen zwoelf Presets unveraendert. Das aktuelle 15-Preset-Profil umfasst Statistik v0.1.5 und Constitution Governance v0.1.5. [Assurance-Integrationsnachweis](docs/maintenance/secure-development-assurance-integration.md).
 
-*The preserved thirteen-preset assurance base retains the original twelve presets. The current fourteen-preset profile adds statistics v0.1.0. See the assurance integration record.*
+*The preserved thirteen-preset assurance base retains the original twelve presets. The current fifteen-preset profile includes statistics v0.1.5 and Constitution Governance v0.1.5. See the assurance integration record.*
 
 ## Reproduzierbare Projekttransparenz / Reproducible Project Transparency
 
