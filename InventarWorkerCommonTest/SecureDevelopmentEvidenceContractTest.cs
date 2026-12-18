@@ -71,23 +71,23 @@ public sealed partial class SecureDevelopmentEvidenceContractTest
     }
 
     /// <summary>
-    /// DE: Prüft die freigegebene 14er-Matrix samt Version, Priorität und Aktivierung.
-    /// EN: Verifies the approved fourteen-preset matrix, versions, priorities and activation.
+    /// DE: Prüft die freigegebene 15er-Matrix samt Version, Priorität und Aktivierung.
+    /// EN: Verifies the approved fifteen-preset matrix, versions, priorities and activation.
     /// </summary>
     [TestMethod]
-    public void InstalledPresetRegistry_MatchesApprovedFourteenPresetProfile()
+    public void InstalledPresetRegistry_MatchesApprovedFifteenPresetProfile()
     {
         using var registry = JsonDocument.Parse(File.ReadAllText(PathInRepository(".specify/presets/.registry")));
-        using var matrix = JsonDocument.Parse(File.ReadAllText(PathInRepository("scripts/config/spec-kit-project-statistics-governance-presets.json")));
+        using var matrix = JsonDocument.Parse(File.ReadAllText(PathInRepository("scripts/config/spec-kit-constitution-governance-presets.json")));
         var presets = registry.RootElement.GetProperty("presets").EnumerateObject().ToArray();
         var expected = matrix.RootElement.GetProperty("presets").EnumerateArray().ToArray();
 
-        Assert.AreEqual(14, expected.Length);
-        Assert.AreEqual(14, expected.Select(preset => preset.GetProperty("id").GetString())
+        Assert.AreEqual(15, expected.Length);
+        Assert.AreEqual(15, expected.Select(preset => preset.GetProperty("id").GetString())
             .Distinct(StringComparer.Ordinal).Count());
         Assert.AreEqual(expected.Length, presets.Length);
         Assert.IsTrue(presets.All(preset => preset.Value.GetProperty("enabled").GetBoolean()));
-        Assert.AreEqual(14, presets.Select(preset => preset.Name).Distinct(StringComparer.Ordinal).Count());
+        Assert.AreEqual(15, presets.Select(preset => preset.Name).Distinct(StringComparer.Ordinal).Count());
         // DE: Die Profilquelle verhindert Drift zwischen isolierten Testkonstanten und Rollout.
         // EN: Binding to the profile avoids drift between isolated test constants and rollout.
         foreach (var definition in expected)
