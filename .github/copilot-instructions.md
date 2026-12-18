@@ -229,13 +229,13 @@ shell commands, and other important information, read the current plan
 
 ## Secure Development Assurance – freigegebenes Projektprofil / Approved Project Profile
 
-- Die unveraendert erhaltene Assurance-Basis ist `secure-development-assurance-thirteen-governance-presets`: die bisherigen zwölf Presets plus `secure-development-assurance-governance` v0.1.11, aktiviert mit Priorität 15. Andere Profile und globale Defaults bleiben unverändert.
+- Die unveraendert erhaltene Assurance-Basis ist `secure-development-assurance-thirteen-governance-presets`: die bisherigen zwölf Presets plus `secure-development-assurance-governance` v0.1.11, aktiviert mit Priorität 15. Heute gilt das 15er-Profil.
 - Maßgebliche Produktquellen sind ausschließlich die veröffentlichten eigenständigen GitHub-Preset-Repositories. Lokale Installationen sind Integrationskopien, keine zusätzlichen Produktquellen; Änderungen entstehen im jeweiligen Preset-Repository, nicht in einem Home-Baseline-Scaffold.
 - `speckit.secure-development-status` prüft Evidence strikt lesend. `speckit.secure-development-review` benötigt einen ausdrücklich beauftragten Gate-/Kontext-Review; die Installation startet keine Reviews und erteilt keine menschlichen Freigaben.
 - Keine C5-Testat-, Zertifizierungs- oder vollständige Readiness-Prüfung; `Ready` gilt nur für den gebundenen Evidence-Kontext. Projektgeführte Baseline-Versionen werden nicht durch die Preset-Version ersetzt.
 - Bedienung, Paketbindung, Erhaltungsnachweis und Grenzen: [Integrationsnachweis](../docs/maintenance/secure-development-assurance-integration.md), relativ zur Repository-Wurzel.
 
-*The preserved assurance base is the thirteen-preset profile: its existing twelve presets plus Secure Development Assurance v0.1.11, enabled at priority 15. Other profiles and global defaults stay unchanged. Published standalone GitHub repositories are the only product sources; installed copies are integrations, not competing sources. Status is read-only; a gate review requires explicit context-specific authority. Installation starts no reviews and grants no human approvals. This is not a C5 attestation, certification, or full readiness check; `Ready` is evidence-context-specific. The project baseline retains its own version. See the integration record relative to the repository root.*
+*The preserved assurance base is the thirteen-preset profile: its existing twelve presets plus Secure Development Assurance v0.1.11, enabled at priority 15. The fifteen-preset profile now applies. Published standalone GitHub repositories are the only product sources; installed copies are integrations, not competing sources. Status is read-only; a gate review requires explicit context-specific authority. Installation starts no reviews and grants no human approvals. This is not a C5 attestation, certification, or full readiness check; `Ready` is evidence-context-specific. The project baseline retains its own version. See the integration record relative to the repository root.*
 
 <!-- BEGIN spec-kit-diagrams-completion -->
 ## Mermaid und Spec-Kit-Abschlussbericht / Mermaid and Spec Kit completion report
@@ -274,9 +274,7 @@ across Spec Kit updates.*
 <!-- project-statistics-rollout:begin -->
 ## Statistik-Preset und Pflege / Statistics preset and maintenance
 
-Das aktuelle Projektprofil ist `project-statistics-fourteen-governance-presets`:
-bestehende 13er-Basis plus Statistik v0.1.5 bei Prioritaet 90. Globale Defaults
-bleiben erhalten; die operative lokale Zuordnung folgt erst nach Lieferung.
+Das Profil `constitution-fifteen-governance-presets` enthält Statistik v0.1.5 mit Priorität 90.
 `docs/project-statistics/config.json` steuert den getrennten UTC-/52-Wochen-Kontext.
 Profil 2 bleibt kanonisch; Referenzmodelle im neuen Kontext bleiben aus.
 Nach abgeschlossenem Feature/Implementierungsabschnitt Inhalte zuerst committen,
@@ -287,12 +285,34 @@ Bedienung: `docs/project-statistics/README.md`; Quellen und Abnahme:
 `docs/maintenance/project-statistics-rollout-v010.md`. Kein automatischer
 Spec-Kit-Lauf und keine Commit-/Push-/Merge- oder menschliche Freigabe durch das Preset.
 
-The current profile adds statistics v0.1.5 at priority 90 to the unchanged
-thirteen-preset base. Preserve global defaults and defer operational assignment
-until delivery. Keep legacy Profile 2 authoritative; use the separate UTC context
+The fifteen-preset profile includes statistics v0.1.5 at priority 90. Keep legacy Profile 2 authoritative; use the separate UTC context
 with reference models disabled. After feature/implementation completion, commit
 content first, preview an expressly authorized update, render both contexts,
 commit outputs and verify read-only status. Statistics do not rate people,
 learning, quality, security or AI productivity. See the repository-relative
 usage and rollout records. Installation grants no feature or delivery authority.
 <!-- project-statistics-rollout:end -->
+
+<!-- project-statistics-pilot:begin -->
+## Einheitliches Fleet-Profil / Shared fleet profile
+
+DE: Level 0 und alle kanonischen Level-1/2-Ziele verwenden
+`constitution-fifteen-governance-presets`. Die 15 Presets enthalten
+`secure-development-assurance-governance` v0.1.11 (Priorität 15),
+`project-statistics-governance` v0.1.5 (90) und
+`constitution-governance` v0.1.5 (5). Die Quellrepos der Klasse
+`preset` bleiben ausgeschlossen. Für Verfassungsbefehle auf Level 1/2
+eine vertrauenswürdige Level-0-Quelle wählen. Installation ändert keine
+Verfassung und startet weder Messung noch Rollout. Die bestehende Statistik
+bleibt maßgeblich. Keine Bewertung von Lernenden durch Statistik.
+
+EN: Level 0 and all canonical Level 1/2 targets use
+`constitution-fifteen-governance-presets`. The 15 presets include
+`secure-development-assurance-governance` v0.1.11 (priority 15),
+`project-statistics-governance` v0.1.5 (90) and
+`constitution-governance` v0.1.5 (5). Source repositories in the
+`preset` class stay excluded. Select a trusted Level 0 source for
+constitution commands on Levels 1/2. Installation does not change a
+constitution or start measurement or rollout. Existing statistics stay
+authoritative. Never use statistics to rate learners.
+<!-- project-statistics-pilot:end -->
