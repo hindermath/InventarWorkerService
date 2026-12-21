@@ -15,14 +15,14 @@
       <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="11.0.1" />
       <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
       <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.7.1" />
-      <PackageReference Include="MongoDB.Driver" Version="3.14.1" />
+      <PackageReference Include="MongoDB.Driver" Version="3.14.2" />
       <PackageReference Include="Npgsql" Version="11.0.0" />
       <PackageReference Include="RestSharp" Version="114.1.0" />
       <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="11.0.1" />
       <PackageReference Include="System.Security.Cryptography.Xml" Version="11.0.1" />
       <PackageReference Include="System.ServiceProcess.ServiceController" Version="11.0.1" />
       <PackageReference Include="Universe.CpuUsage" Version="2.2.778.893" />
-      <PackageReference Include="YamlDotNet" Version="18.1.1" />
+      <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
 </Project>
