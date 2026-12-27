@@ -15,7 +15,7 @@ logic out of Bash, PowerShell, or the shared Python contract core.*
 | Baustein | Verantwortung | Bewusste Grenze |
 |---|---|---|
 | Bash-/PowerShell-Wrapper | Terminal erkennen, UI auswählen, Cache sicher bereitstellen | Keine zweite Engine nach Prozessstart |
-| .NET-10-TUI | Auswahl, Erklärung, Bestätigung, typisierte Argumente, Live-Anzeige | Keine Git-, Paket-, Sync- oder Providerlogik |
+| .NET-11-TUI | Auswahl, Erklärung, Bestätigung, typisierte Argumente, Live-Anzeige | Keine Git-, Paket-, Sync- oder Providerlogik |
 | Plain-Assistent | Lineare Auswahl bei fehlender TUI-Fähigkeit | Dieselben Kombinationen und Standardwerte |
 | Wartungs-Engine | Freshness, Barrieren, Registry, Propagation, Presets, Toolchain, Storage | Keine UI-Abhängigkeit |
 | JSONL-Ereignisse | Advisory Live-Status mit Run-ID und Sequenz | Kein Ersatz für Bericht oder Exitcode |
@@ -93,16 +93,18 @@ unknown values remain unknown.*
 
 Unterstützte Cache-IDs sind `macos-arm64`, `macos-x64`, `linux-arm64`,
 `linux-x64`, `windows-arm64` und `windows-x64`. Restore und Publish verwenden
-die eingecheckten Lockfiles. Bei fehlendem SDK, Buildfehler, fremdem Cache,
-`TERM=dumb` oder ungeeignetem Terminal startet vor der Engine der
-Plain-Assistent. Nach Engine-Start gibt es keinen Fallback und keinen
-automatischen Retry.
+die eingecheckten Lockfiles. Die TUI benötigt das SDK und die Laufzeit
+für .NET 11. Fehlt eines davon, startet vor der Engine der Plain-Assistent.
+Das gilt auch bei Buildfehlern, einem fremden Cache, `TERM=dumb` oder einem
+ungeeigneten Terminal. Nach dem Start der Engine gibt es keinen Wechsel
+und keinen automatischen Wiederholungsversuch.
 
-*Supported cache IDs cover macOS, Linux, and Windows on arm64 and x64. Restore
-and publish use committed lock files. Missing SDK, build failure, foreign
-cache, `TERM=dumb`, or unsuitable terminal capability selects the plain
-assistant before engine start. No fallback or automatic retry exists after
-engine start.*
+*Supported cache IDs cover macOS, Linux, and Windows on arm64 and x64.
+Restore and publish use committed lock files. The TUI requires both the
+.NET 11 SDK and runtime. If either is missing, the plain assistant starts
+before the engine. This also applies to build failures, a foreign cache,
+`TERM=dumb` or an unsuitable terminal. There is no fallback or automatic
+retry after the engine starts.*
 
 DE: Im Klartextmodus wählt eine leere Zeile die Vorschau. Die Werte 1,
 2 und 3 wählen Vorschau, Prüfung und Aktualisierung. Bei anderen Eingaben

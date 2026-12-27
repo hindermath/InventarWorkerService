@@ -707,13 +707,13 @@ function Invoke-HBEnhancedMaintenanceUi {
     }
     $dotnet = Get-Command dotnet -ErrorAction SilentlyContinue
     $dotnetVersion = if ($dotnet) { (& dotnet --version 2>$null) } else { '' }
-    if (-not $dotnet -or $dotnetVersion -notmatch '^(10|11)\.') {
-        Write-Warning '.NET SDK 11 oder 10 fehlt; lineare Ausgabe wird verwendet / .NET SDK 11 or 10 is missing; using plain output.'
+    if (-not $dotnet -or $dotnetVersion -notmatch '^11\.0\.') {
+        Write-Warning '.NET SDK 11 fehlt; lineare Ausgabe wird verwendet / .NET SDK 11 is missing; using plain output.'
         Invoke-HBPlainMaintenanceUi
     }
     $runtimes = & dotnet --list-runtimes 2>$null
-    if ($LASTEXITCODE -ne 0 -or -not ($runtimes -match '^Microsoft\.NETCore\.App 10\.0\.')) {
-        Write-Warning '.NET-10-Laufzeit fehlt; lineare Ausgabe wird verwendet / .NET 10 runtime is missing; using plain output.'
+    if ($LASTEXITCODE -ne 0 -or -not ($runtimes -match '^Microsoft\.NETCore\.App 11\.0\.')) {
+        Write-Warning '.NET-11-Laufzeit fehlt; lineare Ausgabe wird verwendet / .NET 11 runtime is missing; using plain output.'
         Invoke-HBPlainMaintenanceUi
     }
     $project = Join-Path $sourceRoot 'scripts/lib/maintenance-tui/src/HomeBaseline.MaintenanceTui/HomeBaseline.MaintenanceTui.csproj'

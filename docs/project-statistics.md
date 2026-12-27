@@ -312,6 +312,7 @@ und auf explizite Anforderung fortgeschrieben.
 | 2026-10-29 | API-Transport-TLS-Gate / API transport TLS gate | Branch `codex/api-transport-tls`; eine sichtbare Sicherheitskorrektur. Beide Inventar-API-Hosts erzwingen vor dem Listener-Start HTTP nur auf Loopback und HTTPS fuer entfernte oder Wildcard-Bindungen. Lokale Clients und Same-Host-Proxying bleiben erhalten; Remote-Tests akzeptieren nur HTTPS, einen extern bereitgestellten API-Key und keine Redirects. Umfang vor Statistik-Selbstnachweis: netto `412` Produkt-, Test-, Dokumentations- und Evidence-Zeilen. Fokussierte Tests, zwei reale negative Hoststarts, der Release-Build ohne Warnungen und der vollstaendige lokale Lauf mit `107` bestandenen und `34` erwarteten Provider-/Plattform-Skips belegen die Grenze. Referenzen: 80 und 100 Zeilen pro Arbeitstag; Lieferdichte ist keine Stoppuhrmessung. Distribution `sourceOnly`, kein Home-Sync. / One visible security-fix phase enforces loopback-only HTTP and remote HTTPS before listener startup while preserving legitimate local operation. Net volume is 412 lines before statistics self-evidence; focused, process-level, build, and full-suite proof passed. Delivery density is not elapsed time; source-only distribution and no Home sync. |
 | 2026-10-29 | MongoDB-Transport-TLS-Gate / MongoDB transport TLS gate | Branch `codex/mongodb-transport-tls`; eine sichtbare Sicherheitskorrektur. Die gemeinsame Clientgrenze erlaubt Klartext nur fuer genau einen direkten Loopback-Endpunkt und verlangt fuer entfernte Seeds, Topologieerkennung und SRV TLS mit normaler Serverzertifikatspruefung. Das Settings-Modell aktiviert Remote-TLS automatisch und escaped Credentials treiberkonform. Umfang vor Statistik-Selbstnachweis: netto `467` Zeilen (`171` Produktcode, `208` Tests, `88` Sicherheits-, Betriebs- und Evidence-Dokumentation). Der Release-Build bestand ohne Warnungen, der vollstaendige lokale Lauf mit `133` bestandenen Tests und `34` erwarteten Provider-/Plattform-Skips; zwei zusaetzliche MongoDB-8.0.13-Providerfaelle belegen erhaltene lokale Lese- und Schreibpfade. Ein reales Remote-TLS-Zertifikat bleibt Deployment-Evidence. Referenzen: 80 und 100 Zeilen pro Arbeitstag; Lieferdichte ist keine Stoppuhrmessung. Distribution `sourceOnly`, kein Home-Sync. / One visible security-fix phase limits plaintext to one direct loopback endpoint and requires validated TLS for remote seeds and topology discovery. Net volume is 467 lines before statistics self-evidence; build, full-suite, and local provider proof passed. Remote certificate proof remains deployment evidence. Delivery density is not elapsed time; source-only distribution and no Home sync. |
 | 2026-12-21 | YamlDotNet-Sicherheitsupdate / YamlDotNet security update | Branch `fix/yamldotnet-18.1.2`, eine sichtbare Agentensitzung. Eine Paketzeile ersetzt; 0 Produktcode-, Testcode- oder API-Zeilen geändert. Release-Build und 135 lokale Unit-Tests erfolgreich, 34 übersprungen; vollständige CI und Review ausstehend. Die manuellen Referenzen von 80 und 100 Zeilen pro Arbeitstag bleiben unverändert. / One dependency line replaced; no application, test or API code changes. Release build and 135 local unit tests passed, with 34 skipped; full CI and review remain pending. The 80 and 100 lines-per-workday reference values are unchanged. |
+| 2026-12-27 | Wartungsoberfläche / Maintenance TUI | Branch `codex/maintenance-tui-net11`, .NET 11. Vor Statistikdaten begleiteten 13 ergänzte und 13 entfernte Konfigurations- und Startskriptzeilen die Umstellung, dazu Tests (+18/−5) und [Dokumentation](documentation-impact/maintenance-tui-net11.json) (+52/−13). 69 TUI-Tests und 135 Unit-Tests bestanden, 34 übersprungen. Referenzwerte 80 und 100 Zeilen je Arbeitstag. / The .NET 11 change covers configuration and launchers (+13/−13), tests (+18/−5) and documentation (+52/−13), excluding statistics. 69 TUI and 135 unit tests passed, with 34 skipped. Reference values remain 80 and 100 lines per workday. |
 
 ## Statistikprofil-1-Archiv / Statistics Profile 1 Archive
 Basis dieses Schlussblocks sind die aktuell dokumentierten Snapshot- und
@@ -582,25 +583,25 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 252376 lines |
-| Textdateien / Text files | 1869 |
-| Beobachtbarer Zeitraum / Observable period | 2025-12-28..2026-12-22 |
-| Aktivtage / Active days | 103 |
-| Relevante Commits / Relevant commits | 366 |
-| Zeilen je Aktivtag / Lines per active day | 2450.3 |
+| Textbasis / Text base | 252428 lines |
+| Textdateien / Text files | 1870 |
+| Beobachtbarer Zeitraum / Observable period | 2026-01-04..2026-12-27 |
+| Aktivtage / Active days | 104 |
+| Relevante Commits / Relevant commits | 367 |
+| Zeilen je Aktivtag / Lines per active day | 2427.2 |
 | Peak-Tag im Fenster / Peak day in window | 2026-04-19 / 107974 |
 | Peak-Woche im Fenster / Peak week in window | 2026-04-19 / 114277 |
 | Laengste Serie / Longest streak | 8 days |
-| Speedup vs. 80 lines/day | 30.6x |
-| Speedup vs. 100 lines/day | 24.5x |
-| Methodik / Methodology | v2; source `29fb17cfaa95` |
+| Speedup vs. 80 lines/day | 30.3x |
+| Speedup vs. 100 lines/day | 24.3x |
+| Methodik / Methodology | v2; source `c4a66dc9b59d` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
 Produktiv / Production          [#...................]   4.7% | 11839
-Tests                           [#...................]   5.1% | 12866
-Dokumentation / Documentation   [###############.....]  72.7% | 183536
+Tests                           [#...................]   5.1% | 12879
+Dokumentation / Documentation   [###############.....]  72.7% | 183575
 Skripte / Scripts               [###.................]  13.9% | 35123
 Konfiguration / Configuration   [#...................]   2.5% | 6380
 Daten und Medien / Data and media [#...................]   0.4% | 1057
@@ -614,25 +615,25 @@ Die Balken teilen die aktuelle getrackte Textbasis in stabile Kategorien. Prozen
 ### Tagesaktivitaet / Daily Activity
 
 ```text
-Wochen / Weeks 01..26 | 2025-12-28..2026-06-27
-So/Su  0 0 0 0 0 0 0 0 0 0 4 0 4 0 0 2 4 0 0 0 0 0 1 0 4 0
-Mo/Mo  0 0 0 0 0 3 0 0 0 0 0 0 0 2 0 1 4 0 4 0 0 0 0 0 0 0
-Di/Tu  0 0 0 0 0 0 0 0 0 0 2 0 0 3 0 0 0 0 3 0 0 3 0 0 0 0
-Mi/We  0 0 2 2 0 0 0 0 0 0 0 0 1 0 0 0 3 0 2 0 0 0 2 0 4 0
-Do/Th  0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 4 0 0 0 1 0 4 1 0
-Fr/Fr  0 0 1 2 0 2 0 0 0 0 0 0 2 4 0 2 4 0 0 0 4 2 2 0 3 2
-Sa/Sa  0 0 0 1 2 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 4 0
+Wochen / Weeks 01..26 | 2026-01-04..2026-07-04
+So/Su  0 0 0 0 0 0 0 0 0 4 0 4 0 0 2 4 0 0 0 0 0 1 0 4 0 0
+Mo/Mo  0 0 0 0 3 0 0 0 0 0 0 0 2 0 1 4 0 4 0 0 0 0 0 0 0 3
+Di/Tu  0 0 0 0 0 0 0 0 0 2 0 0 3 0 0 0 0 3 0 0 3 0 0 0 0 2
+Mi/We  0 2 2 0 0 0 0 0 0 0 0 1 0 0 0 3 0 2 0 0 0 2 0 4 0 2
+Do/Th  0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 4 0 0 0 1 0 4 1 0 0
+Fr/Fr  0 1 2 0 2 0 0 0 0 0 0 2 4 0 2 4 0 0 0 4 2 2 0 3 2 3
+Sa/Sa  0 0 1 2 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 4 0 4
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-06-28..2026-12-26
-So/Su  0 0 1 4 3 1 4 4 0 4 4 4 4 0 0 0 0 0 0 0 0 3 0 0 0 0
-Mo/Mo  3 1 4 4 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 2 0 2 1 1 1 1
-Di/Tu  2 0 3 4 4 0 0 0 0 1 4 0 0 0 0 0 0 0 3 0 0 1 0 0 0 1
-Mi/We  2 0 0 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 -
-Do/Th  0 0 1 4 0 0 4 0 0 0 0 0 0 0 0 0 0 4 0 2 0 0 0 0 0 -
-Fr/Fr  3 4 4 4 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 4 0 0 0 4 -
-Sa/Sa  4 4 0 4 2 0 2 0 0 0 4 4 2 0 0 0 0 0 3 0 0 0 4 0 0 -
+Wochen / Weeks 27..52 | 2026-07-05..2027-01-02
+So/Su  0 1 4 3 1 4 4 0 4 4 4 4 0 0 0 0 0 0 0 0 3 0 0 0 0 2
+Mo/Mo  1 4 4 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 2 0 2 1 1 1 1 -
+Di/Tu  0 3 4 4 0 0 0 0 1 4 0 0 0 0 0 0 0 3 0 0 1 0 0 0 1 -
+Mi/We  0 0 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 -
+Do/Th  0 1 4 0 0 4 0 0 0 0 0 0 0 0 0 0 4 0 2 0 0 0 0 0 0 -
+Fr/Fr  4 4 4 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 4 0 0 0 4 0 -
+Sa/Sa  4 0 4 2 0 2 0 0 0 4 4 2 0 0 0 0 0 3 0 0 0 4 0 0 0 -
 ```
 
 DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaenderte Textzeilen; - = noch nicht abgelaufen.
@@ -642,24 +643,24 @@ DE: 0 = keine Aenderung; 1 = 1..79; 2 = 80..399; 3 = 400..1599; 4 = 1600+ geaend
 ### Wochenvolumen / Weekly Volume
 
 ```text
-Wochen / Weeks 01..26 | 2025-12-28..2026-06-27
+Wochen / Weeks 01..26 | 2026-01-04..2026-07-04
   cap 200000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       166667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       133333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      100000 | . . . . . . . . . . . . . . . . # . . . . . . . . .
-       66667 | . . . . . . . . . . . . . . . . # . . . . . . . . .
-       33333 | . . . . . . . . . . . . . . . . # . . . . . . . . .
+      100000 | . . . . . . . . . . . . . . . # . . . . . . . . . .
+       66667 | . . . . . . . . . . . . . . . # . . . . . . . . . .
+       33333 | . . . . . . . . . . . . . . . # . . . . . . . . . .
            0 +-----------------------------------------------------
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-06-28..2026-12-26
+Wochen / Weeks 27..52 | 2026-07-05..2027-01-02
   cap 100000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        83333 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        66667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-       50000 | . . . . . . . . . . . . . . . . . . . # . . . . . .
-       33333 | . . . # . . . . . . . . . . . . . . . # . . . . . .
-       16667 | . . . # . . . . . . # . . . . . . . . # . . . . . .
+       50000 | . . . . . . . . . . . . . . . . . . # . . . . . . .
+       33333 | . . # . . . . . . . . . . . . . . . # . . . . . . .
+       16667 | . . # . . . . . . # . . . . . . . . # . . . . . . .
            0 +-----------------------------------------------------
 ```
 
@@ -670,22 +671,22 @@ Das Wochenvolumen zeigt Additionen plus Loeschungen. Es ist Aenderungsaktivitaet
 ### Kumulative Entwicklung / Cumulative Development
 
 ```text
-Wochen / Weeks 01..26 | 2025-12-28..2026-06-27
+Wochen / Weeks 01..26 | 2026-01-04..2026-07-04
   cap 200000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      166667 | . . . . . . . . . . . . . . . . . . . . . . . . # #
-      133333 | . . . . . . . . . . . . . . . . # # # # # # # # # #
-      100000 | . . . . . . . . . . . . . . . . # # # # # # # # # #
-       66667 | . . . . . . . . . . . . . . . . # # # # # # # # # #
-       33333 | . . . . . . . . . . . . . . . . # # # # # # # # # #
+      166667 | . . . . . . . . . . . . . . . . . . . . . . . # # #
+      133333 | . . . . . . . . . . . . . . . # # # # # # # # # # #
+      100000 | . . . . . . . . . . . . . . . # # # # # # # # # # #
+       66667 | . . . . . . . . . . . . . . . # # # # # # # # # # #
+       33333 | . . . . . . . . . . . . . . . # # # # # # # # # # #
            0 +-----------------------------------------------------
 ```
 
 ```text
-Wochen / Weeks 27..52 | 2026-06-28..2026-12-26
+Wochen / Weeks 27..52 | 2026-07-05..2027-01-02
   cap 500000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
       416667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      333333 | . . . . . . . . . . . . . . . . . . # # # # # # # #
-      250000 | . . . . # # # # # # # # # # # # # # # # # # # # # #
+      333333 | . . . . . . . . . . . . . . . . . # # # # # # # # #
+      250000 | . . . # # # # # # # # # # # # # # # # # # # # # # #
       166667 | # # # # # # # # # # # # # # # # # # # # # # # # # #
        83333 | # # # # # # # # # # # # # # # # # # # # # # # # # #
            0 +-----------------------------------------------------
@@ -732,8 +733,8 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..50x
-80 lines/day       [############........] 30.6x
-100 lines/day      [##########..........] 24.5x
+80 lines/day       [############........] 30.3x
+100 lines/day      [##########..........] 24.3x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -746,7 +747,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 100
-Visible repository [##########..........] 2450.3
+Visible repository [##########..........] 2427.2
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -755,9 +756,9 @@ Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schre
 
 ### Textalternative / Text Alternative
 
-DE: Das Fenster beginnt am 2025-12-28 und endet am 2026-12-22. Es enthaelt 103 aktive und 257 inaktive vergangene Tage. Peak-Tag: 2026-04-19 / 107974. Peak-Woche: 2026-04-19 / 114277. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
+DE: Das Fenster beginnt am 2026-01-04 und endet am 2026-12-27. Es enthaelt 104 aktive und 254 inaktive vergangene Tage. Peak-Tag: 2026-04-19 / 107974. Peak-Woche: 2026-04-19 / 114277. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
 
-*EN: The window starts on 2025-12-28 and ends on 2026-12-22. It contains 103 active and 257 inactive elapsed days. Peak day: 2026-04-19 / 107974. Peak week: 2026-04-19 / 114277. Longest streak: 8 days (2026-07-19..2026-07-26).*
+*EN: The window starts on 2026-01-04 and ends on 2026-12-27. It contains 104 active and 254 inactive elapsed days. Peak day: 2026-04-19 / 107974. Peak week: 2026-04-19 / 114277. Longest streak: 8 days (2026-07-19..2026-07-26).*
 
 | Monat / Month | Geaenderte Textzeilen / Changed text lines |
 |---|---:|
@@ -772,6 +773,6 @@ DE: Das Fenster beginnt am 2025-12-28 und endet am 2026-12-22. Es enthaelt 103 a
 | 2026-09 | 37821 |
 | 2026-10 | 2351 |
 | 2026-11 | 63529 |
-| 2026-12 | 16642 |
+| 2026-12 | 16756 |
 
 <!-- project-statistics-v2:end -->
