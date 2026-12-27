@@ -46,8 +46,8 @@ jobs:
             throw "Expected .NET SDK 11.0, found: $sdk"
           }
           $runtimes = dotnet --list-runtimes
-          if ($LASTEXITCODE -ne 0 -or -not ($runtimes -match '^Microsoft\.NETCore\.App 10\.0\.')) {
-            throw 'The net10.0 tests require the .NET 10 runtime.'
+          if ($LASTEXITCODE -ne 0 -or -not ($runtimes -match '^Microsoft\.NETCore\.App 11\.0\.')) {
+            throw 'The net11.0 tests require the .NET 11 runtime.'
           }
 
       - name: Install Python

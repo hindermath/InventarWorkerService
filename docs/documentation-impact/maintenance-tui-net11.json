@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.1",
+  "feature": "maintenance-tui-net11",
+  "entries": [
+    {
+      "changeId": "CHG035",
+      "scope": "Use the .NET 11 SDK and runtime for the maintenance TUI, tests, launchers and CI.",
+      "decision": "UpdateRequired",
+      "rationale": "DE: Die Startskripte prüfen SDK und Laufzeit vor dem Start der Wartungsoberfläche. EN: The launchers check both the SDK and the runtime before starting the maintenance UI.",
+      "documents": [
+        "docs/man/maintain-agentic-workspace.1.md",
+        "docs/architecture/maintenance-tui.md"
+      ],
+      "owner": "Repository Maintainer",
+      "audiences": [
+        "Operators",
+        "Maintainers"
+      ],
+      "readerPaths": [
+        "Maintenance manpage",
+        "Maintenance TUI architecture"
+      ],
+      "canonicalSource": "scripts/lib/maintenance-tui/src/HomeBaseline.MaintenanceTui/HomeBaseline.MaintenanceTui.csproj",
+      "navigationImpact": "Existing entry points remain available.",
+      "documentClass": "ActiveSemantic",
+      "languageStrategy": "German first with equivalent English guidance.",
+      "languagePartners": [],
+      "platformAndExampleProof": "Check both wrappers and the CI runtime requirement against the project and lock files on macOS. Native Linux and Windows runs remain separate.",
+      "distributionClass": "sourceOnly",
+      "homeSyncRequired": false,
+      "evidence": "scripts/tests/test_maintenance_tui_wrappers.py",
+      "risk": "A runtime mismatch would force the plain terminal interface.",
+      "criticality": "Usage",
+      "reevaluationTrigger": "Changes to the target framework, SDK selection or runtime checks."
+    }
+  ]
+}

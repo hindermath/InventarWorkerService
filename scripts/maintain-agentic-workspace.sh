@@ -305,14 +305,14 @@ run_enhanced_ui() {
   if command -v dotnet >/dev/null 2>&1; then
     sdk_version="$(dotnet --version 2>/dev/null)" || sdk_version=''
   fi
-  if [[ "$sdk_version" != 11.* && "$sdk_version" != 10.* ]]; then
-    warn ".NET SDK 11 oder 10 fehlt; lineare Ausgabe wird verwendet / .NET SDK 11 or 10 is missing; using plain output"
+  if [[ "$sdk_version" != 11.0.* ]]; then
+    warn ".NET SDK 11 fehlt; lineare Ausgabe wird verwendet / .NET SDK 11 is missing; using plain output"
     run_plain_ui
     return $?
   fi
   runtimes="$(dotnet --list-runtimes 2>/dev/null)" || runtimes=''
-  if [[ ! "$runtimes" =~ (^|[[:space:]])Microsoft\.NETCore\.App[[:space:]]10\.0\. ]]; then
-    warn ".NET-10-Laufzeit fehlt; lineare Ausgabe wird verwendet / .NET 10 runtime is missing; using plain output"
+  if [[ ! "$runtimes" =~ (^|[[:space:]])Microsoft\.NETCore\.App[[:space:]]11\.0\. ]]; then
+    warn ".NET-11-Laufzeit fehlt; lineare Ausgabe wird verwendet / .NET 11 runtime is missing; using plain output"
     run_plain_ui
     return $?
   fi

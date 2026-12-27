@@ -651,6 +651,19 @@ PY
             powershell_source.index("& $maintenance @parameters"),
         )
 
+    def test_maintenance_runtime_matches_sdk_and_locked_projects(self) -> None:
+        root = REPOSITORY / "scripts/lib/maintenance-tui"
+        projects = list(root.glob("*/*/*.csproj"))
+        self.assertEqual(len(projects), 2)
+        for project in projects:
+            self.assertIn("<TargetFramework>net11.0</TargetFramework>", project.read_text())
+            lock = json.loads(project.with_name("packages.lock.json").read_text())
+            self.assertEqual(list(lock["dependencies"]), ["net11.0"])
+        self.assertIn(r"Microsoft\.NETCore\.App[[:space:]]11\.0\.", BASH_WRAPPER.read_text())
+        workflow = REPOSITORY / ".github/workflows/maintenance-tui.yml"
+        for path in (POWERSHELL_WRAPPER, workflow):
+            self.assertIn(r"^Microsoft\.NETCore\.App 11\.0\.", path.read_text())
+
     def test_cache_bootstrap_is_locked_atomic_and_fails_to_plain_ui(self) -> None:
         bash_source = BASH_WRAPPER.read_text(encoding="utf-8")
         powershell_source = POWERSHELL_WRAPPER.read_text(encoding="utf-8")
@@ -660,7 +673,7 @@ PY
         )
         for token in (
             "command -v dotnet",
-            '"$sdk_version" != 11.*',
+            '"$sdk_version" != 11.0.*',
             "dotnet --list-runtimes",
             "--locked-mode",
             "dotnet publish",
@@ -675,7 +688,7 @@ PY
             self.assertIn(token, bash_source)
         for token in (
             "Get-Command dotnet",
-            r"-notmatch '^(10|11)\.'",
+            r"-notmatch '^11\.0\.'",
             "dotnet --list-runtimes",
             "--locked-mode",
             "dotnet publish",
