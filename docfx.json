@@ -23,6 +23,7 @@
           "index.md",
           "toc.yml",
           "README.md",
+          "README.en.md",
           "docs/**/*.md",
           "docs/toc.yml",
           "api/**/*.yml",
