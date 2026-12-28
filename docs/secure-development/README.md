@@ -29,11 +29,11 @@
 |---|---|
 | [Praxisleitfaden Sicher entwickeln](praxisleitfaden-sichere-entwicklung.md) / [Secure development practice guide](praxisleitfaden-sichere-entwicklung.en.md) | Ergänzende, beispielbasierte Erklärung für Lernende und Entwickler; keine Änderung der kontrollierten Baseline / Additional example-based guidance for learners and developers; no change to the controlled baseline |
 | [Richtlinie_Sichere-Entwicklung.md](Richtlinie_Sichere-Entwicklung.md) | Richtlinienaehnliche Grundlage fuer sichere Entwicklung / Policy-like secure-development baseline |
-| [checklisten/](checklisten/) | Zwoelf Einzelchecklisten fuer fokussierte Pruefungen / Twelve individual checklists for focused reviews |
+| [Einzelchecklisten / Individual checklists](Checklistensammelband_Sichere-Entwicklung.md#kapitelüberblick--chapter-overview) | Zwoelf Einzelchecklisten fuer fokussierte Pruefungen / Twelve individual checklists for focused reviews |
 | [Checklistensammelband_Sichere-Entwicklung.md](Checklistensammelband_Sichere-Entwicklung.md) | Zusammengefuehrter Sammelband fuer vollstaendige Reviews / Combined compendium for full reviews |
 | [baseline-manifest.json](baseline-manifest.json) | Kanonische Dateiliste, Versionen, Statusmodell und erwartete 157 CL-IDs / Canonical file list, versions, status model, and expected 157 CL IDs |
 | [Lernpfad_Sichere-Entwicklung_Lehrjahr-1-bis-3.md](Lernpfad_Sichere-Entwicklung_Lehrjahr-1-bis-3.md) | Sicherheit ab dem ersten Lehrjahr mit wachsender Selbstständigkeit / Security from training year one with increasing independence |
-| [mitgeltende-dokumente/](mitgeltende-dokumente/) | Mitgeltende Leitlinien, Richtlinien und externe Referenzen / Related guidelines, policies, and external references |
+| [Mitgeltende Dokumente / Related documents](mitgeltende-dokumente/README.md) | Mitgeltende Leitlinien, Richtlinien und externe Referenzen / Related guidelines, policies, and external references |
 | [mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md](mitgeltende-dokumente/Verzahnung_Richtlinie_Checklisten_Spec-Kit-Presets.md) | Zentrale Mapping-Datei fuer Richtlinie, Checklisten, mitgeltende Dokumente und Governance-Presets / Central mapping file for guideline, checklists, related documents, and governance presets |
 
 ## Entwicklungs-Sandbox / Development Sandbox

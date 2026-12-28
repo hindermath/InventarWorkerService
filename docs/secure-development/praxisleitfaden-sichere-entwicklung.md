@@ -22,7 +22,7 @@ enthalten.
 Dieser Text erklärt praktische Entscheidungen. Verbindliche Regeln stehen in
 der [Leitlinie für sichere Programmierung](mitgeltende-dokumente/Leitlinie_Sichere-Programmierung.md),
 der [Richtlinie für sichere Entwicklung](Richtlinie_Sichere-Entwicklung.md)
-und den [Checklisten](checklisten/). Für eine konkrete Änderung gelten
+und den [Checklisten](Checklistensammelband_Sichere-Entwicklung.md#kapitelüberblick--chapter-overview). Für eine konkrete Änderung gelten
 zusätzlich deren projektspezifische `SECURITY.md`, Bedrohungsmodell und Tests.
 
 **Nächste sichere Aktion:** Wähle einen Datenfluss deiner Aufgabe. Notiere

@@ -26,8 +26,7 @@
           "README.en.md",
           "docs/**/*.md",
           "docs/toc.yml",
-          "api/**/*.yml",
-          "api/.manifest"
+          "api/**/*.yml"
         ]
       }
     ],
