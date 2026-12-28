@@ -1,19 +1,28 @@
 # InventarWorkerService mit .NET 11 und C# 15 für Windows, macOS und Linux
 
+[Deutscher Lernweg](docs/lernweg.md) · [English introduction](README.en.md)
+
+Der Dienst sammelt Angaben zu Geräten und Software. Prüfe an einer erfundenen Prozessorzahl, wie ein Datenfeld in das Textformat JSON gelangt. Dafür brauchst du keine Zugangsdaten, Datenbank oder Dienstinstallation.
+
+**Dein Einstieg ab dem ersten Ausbildungsjahr**
+
+[Inventardaten und Feldnamen](docs/lernweg.md) mit Startordner, Beispiel und Fehlerhilfe.
+Weiterlesen – [Vom Modell zur Schnittstelle](./docs/erste-schritte.md).
+
 <!-- learner-a11y-baseline:start -->
 ## Lernenden- und A11Y-Basis / Learner and A11Y Baseline
 
 Dieses Lern- und Referenzprojekt richtet sich ab dem ersten Ausbildungsjahr an
-Fachinformatiker*innen, Kaufleute für IT-System-Management und Kaufleute für
-Digitalisierungsmanagement. Inhalte stehen auf Deutsch zuerst und Englisch
+Fachinformatiker*innen aller vier Fachrichtungen, IT-System-Elektroniker*innen,
+Kaufleute für IT-System-Management und Kaufleute für Digitalisierungsmanagement. Inhalte stehen auf Deutsch zuerst und Englisch
 danach, verwenden ungefähr CEFR B2, erklären Fachbegriffe beim ersten Auftreten
 und setzen keine Spec-Kit-Erfahrung voraus. Abhängigkeiten, Zustände und
 Entscheidungen bleiben ohne ausschließlich visuelle Darstellung verständlich.
 `Programmierung #include<everyone>` und WCAG 2.2 Level AA sind die Prüfbasis,
 soweit die Kriterien anwendbar sind.
 
-*This learning and reference project targets IT specialist apprentices and both
-IT management occupations from their first training year. Content is
+*This learning and reference project targets IT specialists in all four disciplines,
+IT systems electronics technicians and both IT management occupations from their first training year. Content is
 German-first/English-second at about CEFR B2, explains technical terms at first
 use, assumes no prior Spec Kit experience, and never relies on visual-only
 dependency, state, or decision information. `Programmierung #include<everyone>`
@@ -44,7 +53,9 @@ pinned to 3.14.1. Use PowerShell 7.7 to load the rebuilt binary service control
 module. The migration does not install PowerShell on the host.
 
 ## Generelles Beispielprojekt
-Gerne! Hier ist ein kleines Beispiel für ein plattformübergreifendes .NET Worker Service-Projekt, das unter Windows als Service, unter Linux als systemd-Daemon und unter macOS als launchd-Daemon laufen kann.
+Der folgende Abschnitt baut **ein eigenes Übungsprojekt**. Wähle dafür einen leeren Ordner außerhalb von `InventarWorkerService`. Nach `cd MyWorkerService` gilt der Befehl `dotnet run` nur für dieses Beispiel. Beende es mit `Strg+C`. Für die erste Übung oben brauchst du weder Administratorrechte noch einen Systemdienst.
+
+The next section creates **a separate practice project**. Use an empty directory outside `InventarWorkerService`. After `cd MyWorkerService`, `dotnet run` starts this sample. Press `Ctrl+C` to stop it. The first exercise above requires no administrator rights or system service.
 
 ### 🧰 Schritt 1: Neues Worker-Projekt erstellen
 ```bash
@@ -91,7 +102,7 @@ private readonly ILogger<Worker> _logger;
     }
 }
 ```
-### 🧪 Test lokal:
+### Das Übungsprojekt in `MyWorkerService` testen
 ```bash
 dotnet run
 ```
@@ -102,6 +113,14 @@ dotnet publish -c Release -r linux-x64 --self-contained false  # Für Linux
 dotnet publish -c Release -r osx-x64 --self-contained false    # Für macOS
 ```
 ## Schritt-für-Schritt-Anleitung für alle drei Plattformen
+
+Die folgenden Beispiele zur Dienstinstallation richten sich an die Administration.
+Prüfe zuerst den Pfad deiner eigenen Anwendung und die Freigabe für den Zielrechner.
+Die aufgeführten Benutzerverzeichnisse gehören zu Beispielsystemen.
+
+The following service installation examples are for administrators. Check your
+own application path and authorisation for the target computer first.
+The user directories shown here belong to example systems.
 Beispiele für die .service-Datei für Linux, eine .plist für macOS für den Autostart und das Ganze als Windows Service zu registrieren.
 Hier sind praktische Schritt-für-Schritt-Anleitung für alle drei Plattformen:
 

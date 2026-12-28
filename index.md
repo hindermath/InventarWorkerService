@@ -11,7 +11,9 @@ _layout: landing
 - [Einleitung / Introduction](docs/einleitung.md)
 - [Erste Schritte / First Steps](docs/erste-schritte.md)
 - [README im Repository / Repository README](README.md)
-- [API-Referenz / API Reference](api/index.html)
+- [Datenmodell für Hardware / Hardware data model](xref:InventarWorkerCommon.Models.Hardware)
+- [Dienststeuerung / Service control](xref:CtrlWorkerCommon.Controller)
+- [PowerShell-Befehle / PowerShell commands](xref:CtrlWorkerServiceCmdlet)
 
 ## API-Umfang / API Scope
 

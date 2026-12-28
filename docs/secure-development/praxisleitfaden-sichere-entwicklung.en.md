@@ -21,7 +21,7 @@ during a single review run.
 This text explains practical decisions. Binding rules are in the
 [secure programming guideline](mitgeltende-dokumente/Leitlinie_Sichere-Programmierung.md),
 the [secure development guideline](Richtlinie_Sichere-Entwicklung.md),
-and the [checklists](checklisten/). A specific change also follows its
+and the [checklists](Checklistensammelband_Sichere-Entwicklung.md#kapitelüberblick--chapter-overview). A specific change also follows its
 project's `SECURITY.md`, threat model, and tests.
 
 **Next safe action:** Select one data flow in your task. Write down its

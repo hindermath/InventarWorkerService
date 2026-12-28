@@ -1,0 +1,16 @@
+/* Lange Beispiele ohne horizontales Scrollen lesen.
+   Read long examples without horizontal scrolling. */
+article pre,
+article pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+/* Für Code gelten die Textfarben des gewählten Themas.
+   Code uses the text colours of the selected theme. */
+article pre code.hljs,
+article pre code.hljs span {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+}

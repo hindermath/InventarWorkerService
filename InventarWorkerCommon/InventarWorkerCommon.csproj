@@ -13,7 +13,6 @@
       <PackageReference Include="Dapper" Version="2.1.100" />
       <PackageReference Include="ini-parser-netstandard" Version="2.5.3" />
       <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="11.0.1" />
-      <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
       <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.7.1" />
       <PackageReference Include="MongoDB.Driver" Version="3.14.2" />
       <PackageReference Include="Npgsql" Version="11.0.0" />
