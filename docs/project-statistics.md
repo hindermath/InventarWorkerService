@@ -583,27 +583,27 @@ Profil 2 verwendet Git-getrackte Textdateien und sichtbare Git-Aktivitaet. Die W
 
 | Kennzahl / Metric | Wert / Value |
 |---|---:|
-| Textbasis / Text base | 252428 lines |
-| Textdateien / Text files | 1870 |
-| Beobachtbarer Zeitraum / Observable period | 2026-01-04..2026-12-28 |
-| Aktivtage / Active days | 105 |
-| Relevante Commits / Relevant commits | 368 |
-| Zeilen je Aktivtag / Lines per active day | 2404.1 |
+| Textbasis / Text base | 271171 lines |
+| Textdateien / Text files | 2022 |
+| Beobachtbarer Zeitraum / Observable period | 2026-01-04..2026-12-31 |
+| Aktivtage / Active days | 106 |
+| Relevante Commits / Relevant commits | 371 |
+| Zeilen je Aktivtag / Lines per active day | 2558.2 |
 | Peak-Tag im Fenster / Peak day in window | 2026-04-19 / 107974 |
 | Peak-Woche im Fenster / Peak week in window | 2026-04-19 / 114277 |
 | Laengste Serie / Longest streak | 8 days |
-| Speedup vs. 80 lines/day | 30.1x |
-| Speedup vs. 100 lines/day | 24.0x |
-| Methodik / Methodology | v2; source `4361dd124775` |
+| Speedup vs. 80 lines/day | 32.0x |
+| Speedup vs. 100 lines/day | 25.6x |
+| Methodik / Methodology | v2; source `4283dc38316d` |
 
 ### Artefaktmix / Artifact Mix
 
 ```text
-Produktiv / Production          [#...................]   4.7% | 11839
-Tests                           [#...................]   5.1% | 12879
-Dokumentation / Documentation   [###############.....]  72.7% | 183575
-Skripte / Scripts               [###.................]  13.9% | 35123
-Konfiguration / Configuration   [#...................]   2.5% | 6380
+Produktiv / Production          [#...................]   4.4% | 11839
+Tests                           [#...................]   4.8% | 12884
+Dokumentation / Documentation   [###############.....]  74.6% | 202302
+Skripte / Scripts               [###.................]  13.0% | 35134
+Konfiguration / Configuration   [#...................]   2.4% | 6380
 Daten und Medien / Data and media [#...................]   0.4% | 1057
 Sonstiger Text / Other text     [#...................]   0.6% | 1575
 ```
@@ -629,9 +629,9 @@ Sa/Sa  0 0 1 2 0 0 0 0 0 0 0 2 0 0 0 0 0 0 0 0 0 0 0 4 0 4
 Wochen / Weeks 27..52 | 2026-07-05..2027-01-02
 So/Su  0 1 4 3 1 4 4 0 4 4 4 4 0 0 0 0 0 0 0 0 3 0 0 0 0 2
 Mo/Mo  1 4 4 0 0 0 2 0 0 4 0 0 0 0 0 0 0 0 2 0 2 1 1 1 1 1
-Di/Tu  0 3 4 4 0 0 0 0 1 4 0 0 0 0 0 0 0 3 0 0 1 0 0 0 1 -
-Mi/We  0 0 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 -
-Do/Th  0 1 4 0 0 4 0 0 0 0 0 0 0 0 0 0 4 0 2 0 0 0 0 0 0 -
+Di/Tu  0 3 4 4 0 0 0 0 1 4 0 0 0 0 0 0 0 3 0 0 1 0 0 0 1 0
+Mi/We  0 0 2 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0
+Do/Th  0 1 4 0 0 4 0 0 0 0 0 0 0 0 0 0 4 0 2 0 0 0 0 0 0 4
 Fr/Fr  4 4 4 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 4 0 0 0 4 0 -
 Sa/Sa  4 0 4 2 0 2 0 0 0 4 4 2 0 0 0 0 0 3 0 0 0 4 0 0 0 -
 ```
@@ -660,7 +660,7 @@ Wochen / Weeks 27..52 | 2026-07-05..2027-01-02
        66667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
        50000 | . . . . . . . . . . . . . . . . . . # . . . . . . .
        33333 | . . # . . . . . . . . . . . . . . . # . . . . . . .
-       16667 | . . # . . . . . . # . . . . . . . . # . . . . . . .
+       16667 | . . # . . . . . . # . . . . . . . . # . . . . . . #
            0 +-----------------------------------------------------
 ```
 
@@ -684,7 +684,7 @@ Wochen / Weeks 01..26 | 2026-01-04..2026-07-04
 ```text
 Wochen / Weeks 27..52 | 2026-07-05..2027-01-02
   cap 500000 | . . . . . . . . . . . . . . . . . . . . . . . . . .
-      416667 | . . . . . . . . . . . . . . . . . . . . . . . . . .
+      416667 | . . . . . . . . . . . . . . . . . . . . . . . . . #
       333333 | . . . . . . . . . . . . . . . . . # # # # # # # # #
       250000 | . . . # # # # # # # # # # # # # # # # # # # # # # #
       166667 | # # # # # # # # # # # # # # # # # # # # # # # # # #
@@ -733,8 +733,8 @@ Die festen Slots halten den Phasenvergleich auch bei fehlenden oder spaeter erga
 
 ```text
 Scale: 0..50x
-80 lines/day       [############........] 30.1x
-100 lines/day      [##########..........] 24.0x
+80 lines/day       [#############.......] 32.0x
+100 lines/day      [##########..........] 25.6x
 ```
 
 Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen Referenzen. Sie messen keine Arbeitszeit.
@@ -747,7 +747,7 @@ Die Faktoren vergleichen sichtbare Lieferdichte mit den dokumentierten manuellen
 Scale: 0..5000 lines/day
 Experienced manual [#...................] 80
 Thorsten solo      [#...................] 100
-Visible repository [##########..........] 2404.1
+Visible repository [##########..........] 2558.2
 ```
 
 Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schreibt die Git-Aktivitaet keiner Person oder KI pauschal zu.
@@ -756,9 +756,9 @@ Die gemeinsame Skala vergleicht Referenzen und sichtbare Lieferdichte. Sie schre
 
 ### Textalternative / Text Alternative
 
-DE: Das Fenster beginnt am 2026-01-04 und endet am 2026-12-28. Es enthaelt 105 aktive und 254 inaktive vergangene Tage. Peak-Tag: 2026-04-19 / 107974. Peak-Woche: 2026-04-19 / 114277. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
+DE: Das Fenster beginnt am 2026-01-04 und endet am 2026-12-31. Es enthaelt 106 aktive und 256 inaktive vergangene Tage. Peak-Tag: 2026-04-19 / 107974. Peak-Woche: 2026-04-19 / 114277. Laengste Serie: 8 Tage (2026-07-19..2026-07-26).
 
-*EN: The window starts on 2026-01-04 and ends on 2026-12-28. It contains 105 active and 254 inactive elapsed days. Peak day: 2026-04-19 / 107974. Peak week: 2026-04-19 / 114277. Longest streak: 8 days (2026-07-19..2026-07-26).*
+*EN: The window starts on 2026-01-04 and ends on 2026-12-31. It contains 106 active and 256 inactive elapsed days. Peak day: 2026-04-19 / 107974. Peak week: 2026-04-19 / 114277. Longest streak: 8 days (2026-07-19..2026-07-26).*
 
 | Monat / Month | Geaenderte Textzeilen / Changed text lines |
 |---|---:|
@@ -773,6 +773,6 @@ DE: Das Fenster beginnt am 2026-01-04 und endet am 2026-12-28. Es enthaelt 105 a
 | 2026-09 | 37821 |
 | 2026-10 | 2351 |
 | 2026-11 | 63529 |
-| 2026-12 | 16758 |
+| 2026-12 | 40711 |
 
 <!-- project-statistics-v2:end -->

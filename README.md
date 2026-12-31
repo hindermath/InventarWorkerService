@@ -1371,9 +1371,9 @@ Die lebende Projektstatistik steht in `docs/project-statistics.md`. Sie wird rep
 
 ## Secure Development Assurance – Projektintegration / Project Integration
 
-Die erhaltene 13-Preset-Assurance-Basis ergaenzt die bisherigen zwoelf Presets unveraendert. Das aktuelle 15-Preset-Profil umfasst Statistik v0.1.5 und Constitution Governance v0.1.5. [Assurance-Integrationsnachweis](docs/maintenance/secure-development-assurance-integration.md).
+Die erhaltene 13-Preset-Assurance-Basis ergaenzt die bisherigen zwoelf Presets unveraendert. Das aktuelle 15-Preset-Profil umfasst Statistik v0.1.8 und Constitution Governance v0.2.2. [Assurance-Integrationsnachweis](docs/maintenance/secure-development-assurance-integration.md).
 
-*The preserved thirteen-preset assurance base retains the original twelve presets. The current fifteen-preset profile includes statistics v0.1.5 and Constitution Governance v0.1.5. See the assurance integration record.*
+*The preserved thirteen-preset assurance base retains the original twelve presets. The current fifteen-preset profile includes statistics v0.1.8 and Constitution Governance v0.2.2. See the assurance integration record.*
 
 ## Reproduzierbare Projekttransparenz / Reproducible Project Transparency
 
